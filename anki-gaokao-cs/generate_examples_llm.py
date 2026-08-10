@@ -30,7 +30,8 @@ Rules:
 - Do NOT use meta classroom tricks (sticky notes, shouting the word at a hackathon, "remember the word X").
 - Function words (a/the/of/to...) must appear naturally in a real technical sentence.
 - Sensitive/medical/political words: use a plausible peripheral workplace/news/policy/tech-compliance/HR context; never force them into model-training nonsense.
-- The exact TARGET WORD spelling must appear in the English sentence (not only a related form like "boarded" for "aboard").
+- Concrete everyday nouns (food, family, holiday props, currency, metric units): use realistic office peripheral scenes (canteen, facilities, logistics, budget report, site survey, holiday lobby display). This is OK and preferred over forced algorithm metaphors.
+- The exact TARGET WORD spelling must appear in the English sentence (not plural/US variant): use "dollar" not "dollars", "kilometre" not "kilometer", "egg" not "eggs" unless the lemma itself is plural.
 - Avoid Chinglish and template sameness across items.
 Return ONLY valid JSON array. Each item:
 {"word":"...","example_en":"...","example_zh":"..."}
@@ -40,7 +41,7 @@ REVIEW_SYSTEM = """You are a strict QA editor for English vocabulary example sen
 For each item, check:
 1) Grammar & natural US English
 2) Target word used with correct meaning/POS matching the given gloss; the exact spelling must appear in the English sentence
-3) Realistic IT/AI workplace scene (not absurd, not classroom meta). For sensitive words, a compliance/HR/policy tech context is OK.
+3) Realistic IT/AI workplace or plausible office peripheral scene (canteen/facilities/logistics/budget/HR/compliance/site survey/holiday lobby). Not absurd, not classroom meta. Everyday concrete nouns in such peripheral scenes should PASS. For unit/currency lemmas (kilometre, metre, centimetre, dollar), the exact singular spelling MUST appear (e.g. "one kilometre") and must PASS; do not demand plural.
 4) Chinese translation matches English
 5) Length roughly 8鈥?8 English words
 Return ONLY valid JSON array:

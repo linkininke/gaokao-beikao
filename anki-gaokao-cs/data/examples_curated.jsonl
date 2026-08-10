@@ -41,6 +41,7 @@
 {"word": "ache", "example_en": "After long hours of coding, my back began to ache.", "example_zh": "长时间编程后，我的背开始疼痛。", "gloss": "vi. & n. 痛，疼痛", "reviewed": "pass"}
 {"word": "achieve", "example_en": "We hope to achieve better performance with the new software.", "example_zh": "我们希望通过新软件实现更好的性能。", "gloss": "vt. 达到，取得", "reviewed": "pass"}
 {"word": "achievement", "example_en": "Completing the project ahead of schedule is a great achievement.", "example_zh": "提前完成项目是一个伟大的成就。", "gloss": "n. 成就，成绩，功绩", "reviewed": "pass"}
+{"word": "acid", "example_en": "The software requires an acid test for reliability.", "example_zh": "该软件需要进行酸性测试以确保可靠性。", "gloss": "adj. 酸的", "reviewed": "pass"}
 {"word": "acknowledge", "example_en": "We must acknowledge the team's effort in this project.", "example_zh": "我们必须承认团队在这个项目中的努力。", "gloss": "v. 承认，答谢", "reviewed": "pass"}
 {"word": "acquaintance", "example_en": "I have an acquaintance in the cybersecurity field.", "example_zh": "我在网络安全领域有一个熟人。", "gloss": "n. 熟人，（与某人）认识", "reviewed": "pass"}
 {"word": "acquire", "example_en": "We plan to acquire new technology to enhance our product.", "example_zh": "我们计划获得新技术以提升我们的产品。", "gloss": "v. 获得，得到", "reviewed": "pass"}
@@ -311,6 +312,7 @@
 {"word": "bakery", "example_en": "The project team met at a nearby bakery for brainstorming.", "example_zh": "项目团队在附近的面包店进行头脑风暴。", "gloss": "n. 面包店", "reviewed": "pass"}
 {"word": "balance", "example_en": "Maintaining balance in the server load is crucial.", "example_zh": "保持服务器负载的平衡至关重要。", "gloss": "n. 平衡", "reviewed": "pass"}
 {"word": "balcony", "example_en": "Our office has a balcony for team brainstorming sessions.", "example_zh": "我们的办公室有一个阳台用于团队头脑风暴会议。", "gloss": "n. 阳台；楼座", "reviewed": "pass"}
+{"word": "ball", "example_en": "The team used a soccer ball for testing AI.", "example_zh": "团队使用足球进行人工智能测试。", "gloss": "n. 球；舞会", "reviewed": "pass"}
 {"word": "ballet", "example_en": "Data visualization can sometimes resemble a ballet performance.", "example_zh": "数据可视化有时可以像一场芭蕾舞表演。", "gloss": "n. 芭蕾舞", "reviewed": "pass"}
 {"word": "balloon", "example_en": "We used a balloon to illustrate the cloud computing concept.", "example_zh": "我们用气球来说明云计算的概念。", "gloss": "n. 气球", "reviewed": "pass"}
 {"word": "bamboo", "example_en": "The new office design incorporates bamboo for eco-friendliness.", "example_zh": "新的办公室设计融入了竹子以体现环保。", "gloss": "n. 竹", "reviewed": "pass"}
@@ -335,9 +337,11 @@
 {"word": "basket", "example_en": "We put all the cables in a basket for organization.", "example_zh": "我们把所有电缆放在一个篮子里以便整理。", "gloss": "n. 篮子", "reviewed": "pass"}
 {"word": "basketball", "example_en": "The AI can predict outcomes of basketball games.", "example_zh": "人工智能可以预测篮球比赛的结果。", "gloss": "n. 篮球", "reviewed": "pass"}
 {"word": "bat", "example_en": "We designed a bat for the baseball simulation software.", "example_zh": "我们为棒球模拟软件设计了一根球棒。", "gloss": "n. （棒球、板球的）球棒；蝙蝠", "reviewed": "pass"}
+{"word": "bath", "example_en": "The server room has a cooling bath for efficiency.", "example_zh": "服务器机房有一个冷却浴槽以提高效率。", "gloss": "n. 洗澡；浴室；澡盆", "reviewed": "pass"}
 {"word": "bathe", "example_en": "We need to bathe the code in rigorous testing.", "example_zh": "我们需要对代码进行严格测试。", "gloss": "vi. 洗澡；游泳", "reviewed": "pass"}
 {"word": "bathrobe", "example_en": "I wore my bathrobe while reviewing the latest code changes.", "example_zh": "我穿着浴衣查看最新的代码更改。", "gloss": "n. 浴衣", "reviewed": "pass"}
 {"word": "bathroom", "example_en": "The office bathroom is equipped with smart sensors for cleanliness.", "example_zh": "办公室的盥洗室配备了智能传感器以保持清洁。", "gloss": "n. 浴室，盥洗室", "reviewed": "pass"}
+{"word": "bathtub", "example_en": "They installed a smart bathtub that monitors water usage.", "example_zh": "他们安装了一个智能澡盆，可以监测用水量。", "gloss": "n. 澡盆", "reviewed": "pass"}
 {"word": "battery", "example_en": "We need a backup battery for the server room.", "example_zh": "我们需要一个备用电池为服务器房间。", "gloss": "n. 电池", "reviewed": "pass"}
 {"word": "battle", "example_en": "The battle against bugs is ongoing in our project.", "example_zh": "在我们的项目中与错误的战斗仍在继续。", "gloss": "n. 战斗；战役", "reviewed": "pass"}
 {"word": "bay", "example_en": "The cloud services are hosted in a secure bay.", "example_zh": "云服务托管在一个安全的海湾中。", "gloss": "n. 湾；海湾", "reviewed": "pass"}
@@ -387,6 +391,7 @@
 {"word": "betray", "example_en": "Never betray your team's trust during projects.", "example_zh": "在项目中永远不要出卖团队的信任。", "gloss": "v. 出卖，泄露（机密），辜负", "reviewed": "pass"}
 {"word": "between", "example_en": "The server is located between the main database and clients.", "example_zh": "服务器位于主数据库和客户端之间。", "gloss": "prep. 在（两者）之间；在…中间", "reviewed": "pass"}
 {"word": "beyond", "example_en": "We need to look beyond our current technology stack.", "example_zh": "我们需要超越当前的技术栈。", "gloss": "prep. （表示位置）在…的那边", "reviewed": "pass"}
+{"word": "bicycle", "example_en": "He rides his bicycle to the office every morning.", "example_zh": "他每天早上骑自行车去办公室。", "gloss": "n. 自行车", "reviewed": "pass"}
 {"word": "bid", "example_en": "We placed a bid for the new software contract.", "example_zh": "我们为新的软件合同提交了投标。", "gloss": "v. & n. 出价，投标，向（某人）道别", "reviewed": "pass"}
 {"word": "big", "example_en": "The big data project requires more resources now.", "example_zh": "这个大数据项目现在需要更多资源。", "gloss": "adj. 大的", "reviewed": "pass"}
 {"word": "bike", "example_en": "I usually bike to work when the weather permits.", "example_zh": "天气允许时，我通常骑自行车上班。", "gloss": "n. 自行车", "reviewed": "pass"}
@@ -396,6 +401,7 @@
 {"word": "birth", "example_en": "The birth of new technologies often disrupts markets.", "example_zh": "新技术的诞生往往会扰乱市场。", "gloss": "n. 出生；诞生", "reviewed": "pass"}
 {"word": "birthday", "example_en": "We celebrated her birthday with a virtual meeting.", "example_zh": "我们通过虚拟会议庆祝了她的生日。", "gloss": "n. 生日", "reviewed": "pass"}
 {"word": "birthplace", "example_en": "Her birthplace inspired the design of the software.", "example_zh": "她的出生地激发了软件的设计灵感。", "gloss": "n. 出生地；故乡", "reviewed": "pass"}
+{"word": "biscuit", "example_en": "We offered a biscuit during the meeting break.", "example_zh": "会议休息时我们提供了饼干。", "gloss": "n. 饼干", "reviewed": "pass"}
 {"word": "bit", "example_en": "I need a bit more time to complete this task.", "example_zh": "我需要一点时间来完成这个任务。", "gloss": "n. 一点，一些，少量的", "reviewed": "pass"}
 {"word": "bite", "example_en": "The security system can bite back at intruders.", "example_zh": "安全系统可以对入侵者反击。", "gloss": "v. 咬；叮", "reviewed": "pass"}
 {"word": "bitter", "example_en": "The bitter truth is that we missed the deadline.", "example_zh": "残酷的事实是我们错过了截止日期。", "gloss": "adj. 有苦味的；痛苦的，难过的；严酷的", "reviewed": "pass"}
@@ -442,6 +448,7 @@
 {"word": "bowling", "example_en": "Our team is going bowling for a fun outing this Friday night.", "example_zh": "我们团队这个星期五晚上去保龄球馆娱乐。", "gloss": "n. 保龄球", "reviewed": "pass"}
 {"word": "box", "example_en": "Please place the new hardware in the box for inventory.", "example_zh": "请把新硬件放进盒子里以便入库。", "gloss": "n. 盒子，箱子", "reviewed": "pass"}
 {"word": "boxing", "example_en": "The boxing championship event was streamed live to our employees.", "example_zh": "拳击冠军赛活动通过直播向我们的员工播放。", "gloss": "n. 拳击（运动）", "reviewed": "pass"}
+{"word": "boy", "example_en": "The boy in our coding class is talented.", "example_zh": "我们编程班里的男孩很有才华。", "gloss": "n. 男孩", "reviewed": "pass"}
 {"word": "boycott", "example_en": "We decided to boycott that vendor for unethical practices.", "example_zh": "我们决定抵制那个供应商的不道德行为。", "gloss": "v. 拒绝购买，抵制", "reviewed": "pass"}
 {"word": "brain", "example_en": "The brain of the system integrates multiple data sources.", "example_zh": "系统的核心整合了多个数据源。", "gloss": "n. 脑（子）", "reviewed": "pass"}
 {"word": "brake", "example_en": "Make sure to test the brake system before deployment.", "example_zh": "确保在部署前测试刹车系统。", "gloss": "n. 闸 vi. 刹车", "reviewed": "pass"}
@@ -458,6 +465,8 @@
 {"word": "breathe", "example_en": "Remember to breathe during your stressful coding sessions.", "example_zh": "在压力大的编码过程中记得要呼吸。", "gloss": "vi. 呼吸", "reviewed": "pass"}
 {"word": "breathless", "example_en": "The breathless pace of development keeps us challenged.", "example_zh": "开发的快速节奏让我们不断面临挑战。", "gloss": "adj. 气喘吁吁的，上气不接下气的", "reviewed": "pass"}
 {"word": "brick", "example_en": "Each brick in our architecture supports system scalability.", "example_zh": "我们架构中的每一块砖都支持系统的可扩展性。", "gloss": "n. 砖；砖块", "reviewed": "pass"}
+{"word": "bride", "example_en": "The bride uses a wedding planning app for organization.", "example_zh": "新娘使用婚礼策划应用程序进行组织。", "gloss": "n. 新娘", "reviewed": "pass"}
+{"word": "bridegroom", "example_en": "The bridegroom coordinated the tech setup for their wedding.", "example_zh": "新郎协调了他们婚礼的技术设备。", "gloss": "n. 新郎", "reviewed": "pass"}
 {"word": "bridge", "example_en": "We built a bridge between data sources for integration.", "example_zh": "我们在数据源之间建立了一座桥以实现集成。", "gloss": "n. 桥", "reviewed": "pass"}
 {"word": "brief", "example_en": "Please provide a brief summary of the project.", "example_zh": "请提供该项目的简洁总结。", "gloss": "adj. 简洁的", "reviewed": "pass"}
 {"word": "bright", "example_en": "Her bright ideas helped improve our software significantly.", "example_zh": "她聪明的想法大大改善了我们的软件。", "gloss": "adj. 明亮的；聪明的", "reviewed": "pass"}
@@ -513,6 +522,7 @@
 {"word": "cancel", "example_en": "We need to cancel the outdated software licenses.", "example_zh": "我们需要取消过时的软件许可证。", "gloss": "vt. 取消", "reviewed": "pass"}
 {"word": "cancer", "example_en": "The team analyzed data related to cancer research.", "example_zh": "团队分析了与癌症研究相关的数据。", "gloss": "n. 癌", "reviewed": "pass"}
 {"word": "candidate", "example_en": "She is a strong candidate for the developer position.", "example_zh": "她是开发职位的有力候选人。", "gloss": "n. 候选人，申请人", "reviewed": "pass"}
+{"word": "candle", "example_en": "We lit a candle during the evening team-building event.", "example_zh": "在晚上的团队建设活动中，我们点燃了一根蜡烛。", "gloss": "n. 蜡烛", "reviewed": "pass"}
 {"word": "candy", "example_en": "Our new app is like candy for data scientists.", "example_zh": "我们的新应用对数据科学家来说就像糖果。", "gloss": "n. 糖果", "reviewed": "pass"}
 {"word": "canteen", "example_en": "The canteen offers healthy meals for staff.", "example_zh": "食堂为员工提供健康的餐点。", "gloss": "n. 餐厅；食堂", "reviewed": "pass"}
 {"word": "cap", "example_en": "Make sure to put a cap on the USB drive.", "example_zh": "确保给USB驱动器盖上盖子。", "gloss": "n. （无檐的或仅在前面有檐的）帽子；（瓶子的）盖；（钢笔等的）笔套", "reviewed": "pass"}
@@ -561,6 +571,7 @@
 {"word": "cell", "example_en": "The data scientist analyzed each cell of the dataset.", "example_zh": "数据科学家分析了数据集的每个单元。", "gloss": "n. （监狱的）单人牢房；（修道院等的）单人小室；（蜂巢的）小蜂窝，蜂房；［生物］细胞", "reviewed": "pass"}
 {"word": "cent", "example_en": "The software tool costs just one cent per user monthly.", "example_zh": "这个软件工具每位用户每月只需一美分。", "gloss": "n. 美分（100cent=1dollar）", "reviewed": "pass"}
 {"word": "centigrade", "example_en": "The server room temperature should be kept at 20 centigrade.", "example_zh": "服务器机房的温度应保持在20摄氏度。", "gloss": "adj. 摄氏的", "reviewed": "pass"}
+{"word": "centimetre", "example_en": "The dimensions must be in centimetre for accuracy.", "example_zh": "尺寸必须以厘米为单位以确保准确。", "gloss": "n. 公分，厘米（美 centimeter）", "reviewed": "pass"}
 {"word": "central", "example_en": "The central server handles all the company’s data requests.", "example_zh": "中央服务器处理公司的所有数据请求。", "gloss": "adj. 中心，中央；主要的", "reviewed": "pass"}
 {"word": "centre", "example_en": "The IT department is located at the centre of the office.", "example_zh": "IT部门位于办公室的中心位置。", "gloss": "n. 中心，中央", "reviewed": "pass"}
 {"word": "century", "example_en": "The last century saw massive advancements in technology.", "example_zh": "上个世纪见证了技术的巨大进步。", "gloss": "n. 世纪，百年", "reviewed": "pass"}
@@ -611,6 +622,7 @@
 {"word": "choice", "example_en": "Choosing the right framework is a critical choice.", "example_zh": "选择正确的框架是一个关键选择。", "gloss": "n. 选择；抉择", "reviewed": "pass"}
 {"word": "choke", "example_en": "Ensure the system doesn't choke under heavy load.", "example_zh": "确保系统在高负载下不会窒息。", "gloss": "n. & v. 窒息", "reviewed": "pass"}
 {"word": "choose", "example_en": "You can choose your preferred coding style for the project.", "example_zh": "你可以选择项目中喜欢的编码风格。", "gloss": "vt. 选择，挑选", "reviewed": "pass"}
+{"word": "chopsticks", "example_en": "The team enjoyed lunch using chopsticks together.", "example_zh": "团队一起用筷子享用午餐。", "gloss": "n. 筷子", "reviewed": "pass"}
 {"word": "Christmas", "example_en": "The company organized a Christmas party for employees.", "example_zh": "公司为员工组织了圣诞派对。", "gloss": "n. 圣诞节（12 月 25 日）", "reviewed": "pass"}
 {"word": "church", "example_en": "The tech community often meets at the local church.", "example_zh": "科技社区经常在当地教堂见面。", "gloss": "n. 教堂；教会", "reviewed": "pass"}
 {"word": "cigar", "example_en": "He celebrated the project success with a fine cigar.", "example_zh": "他用一根好雪茄庆祝项目成功。", "gloss": "n. 雪茄烟", "reviewed": "pass"}
@@ -633,6 +645,7 @@
 {"word": "classical", "example_en": "We are using classical algorithms to solve this problem.", "example_zh": "我们正在使用经典算法来解决这个问题。", "gloss": "adj. 传统的；古典的", "reviewed": "pass"}
 {"word": "classify", "example_en": "We need to classify the data into different categories.", "example_zh": "我们需要将数据分类为不同的类别。", "gloss": "v. 分类，归类", "reviewed": "pass"}
 {"word": "classmate", "example_en": "My classmate developed an app for project management.", "example_zh": "我的同班同学开发了一款项目管理应用。", "gloss": "n. 同班同学", "reviewed": "pass"}
+{"word": "classroom", "example_en": "We transformed the old classroom into a tech lab.", "example_zh": "我们将旧教室改造成了一个技术实验室。", "gloss": "n. 教室", "reviewed": "pass"}
 {"word": "clause", "example_en": "The contract includes a clause on data protection compliance.", "example_zh": "合同包含有关数据保护合规性的条款。", "gloss": "n. （文件的）条款，款项；【语】从句", "reviewed": "pass"}
 {"word": "claw", "example_en": "These security measures act like a claw to protect data.", "example_zh": "这些安全措施像爪子一样保护数据。", "gloss": "n. 爪", "reviewed": "pass"}
 {"word": "clay", "example_en": "Our team used clay to prototype the hardware design.", "example_zh": "我们的团队使用黏土来原型设计硬件。", "gloss": "n. 黏土，陶土", "reviewed": "pass"}
@@ -786,6 +799,7 @@
 {"word": "correspond", "example_en": "Our findings correspond with the latest industry standards.", "example_zh": "我们的发现与最新的行业标准一致。", "gloss": "vi. 一致；与……相当；（与人）通信，有书信往来", "reviewed": "pass"}
 {"word": "corrupt", "example_en": "We must ensure our software is not susceptible to corrupt data.", "example_zh": "我们必须确保我们的软件不易受到数据损坏的影响。", "gloss": "adj. 贪污的，腐败的 v. 使腐化，使堕落", "reviewed": "pass"}
 {"word": "cost", "example_en": "The cost of cloud storage has decreased significantly this year.", "example_zh": "今年云存储的成本显著降低。", "gloss": "v. 值（钱），花费 n. 价格", "reviewed": "pass"}
+{"word": "cottage", "example_en": "The team rented a cottage for their annual retreat.", "example_zh": "团队租了一座小屋进行年度静修。", "gloss": "n. （郊外）小屋，村舍，别墅", "reviewed": "pass"}
 {"word": "cotton", "example_en": "Our new uniforms are made of 100% cotton fabric.", "example_zh": "我们的新制服由100%棉质面料制成。", "gloss": "n. 棉花 adj. 棉花的", "reviewed": "pass"}
 {"word": "cough", "example_en": "She had to cough during the video conference call.", "example_zh": "她在视频会议中不得不咳嗽。", "gloss": "n. & vi. 咳嗽", "reviewed": "pass"}
 {"word": "could", "example_en": "We could improve system performance with better algorithms.", "example_zh": "我们可以通过更好的算法来提高系统性能。", "gloss": "v. （can 的过去式）可以…；（表示许可或请求）可以…，行", "reviewed": "pass"}
@@ -793,6 +807,7 @@
 {"word": "count", "example_en": "Make sure to count all the user feedback before analysis.", "example_zh": "确保在分析之前统计所有用户反馈。", "gloss": "vt. 数，点数", "reviewed": "pass"}
 {"word": "counter", "example_en": "The help desk counter is open for technical support requests.", "example_zh": "帮助台柜台开放以处理技术支持请求。", "gloss": "n. 柜台，结账处", "reviewed": "pass"}
 {"word": "country", "example_en": "Our software complies with regulations in every country we operate.", "example_zh": "我们的软件符合我们运营的每个国家的法规。", "gloss": "n. 国家；农村，乡下", "reviewed": "pass"}
+{"word": "countryside", "example_en": "Data scientists often seek inspiration in the countryside.", "example_zh": "数据科学家常常在乡下寻找灵感。", "gloss": "n. 乡下，农村", "reviewed": "pass"}
 {"word": "county", "example_en": "The software project spans multiple county jurisdictions for compliance.", "example_zh": "该软件项目涵盖多个县的管辖范围以确保合规。", "gloss": "n. 县，郡", "reviewed": "pass"}
 {"word": "couple", "example_en": "Our team consists of a couple of data engineers and analysts.", "example_zh": "我们的团队由一对数据工程师和分析师组成。", "gloss": "n. 夫妇，一对", "reviewed": "pass"}
 {"word": "courage", "example_en": "It takes courage to propose innovative ideas in tech meetings.", "example_zh": "在技术会议上提出创新想法需要勇气。", "gloss": "n. 勇气；胆略", "reviewed": "pass"}
@@ -843,6 +858,7 @@
 {"word": "cute", "example_en": "The design team created a cute user interface prototype.", "example_zh": "设计团队创建了一个可爱的用户界面原型。", "gloss": "adj. 漂亮的，可爱的；小巧玲珑的", "reviewed": "pass"}
 {"word": "cycle", "example_en": "We will cycle through the data to analyze trends.", "example_zh": "我们将循环处理数据以分析趋势。", "gloss": "n. 循环；自行车 vi. 骑自行车", "reviewed": "pass"}
 {"word": "cyclist", "example_en": "The company encourages every cyclist to use secure bike storage.", "example_zh": "公司鼓励每位骑自行车的人使用安全的自行车存储。", "gloss": "n. 骑自行车的人", "reviewed": "pass"}
+{"word": "dad", "example_en": "My dad taught me how to code in Python.", "example_zh": "我爸爸教我如何用Python编程。", "gloss": "n. （口）爸爸，爹爹", "reviewed": "pass"}
 {"word": "daily", "example_en": "I review the daily reports to track project progress.", "example_zh": "我每天查看报告以跟踪项目进展。", "gloss": "adj. 每日的；日常的 adv. 每天 n. 日报", "reviewed": "pass"}
 {"word": "dam", "example_en": "The data dam prevents overflow during high traffic periods.", "example_zh": "数据堤坝在高流量期间防止溢出。", "gloss": "n. 水坝，堰堤", "reviewed": "pass"}
 {"word": "damage", "example_en": "We must assess any damage caused by the outage.", "example_zh": "我们必须评估停机造成的损害。", "gloss": "n. & vt. 毁坏，损害", "reviewed": "pass"}
@@ -994,6 +1010,7 @@
 {"word": "document", "example_en": "Please document all changes made to the software repository.", "example_zh": "请记录对软件库所做的所有更改。", "gloss": "n. 文件；文献", "reviewed": "pass"}
 {"word": "dog", "example_en": "We named the project after a dog breed.", "example_zh": "我们以一种狗的品种命名这个项目。", "gloss": "n. 狗", "reviewed": "pass"}
 {"word": "doll", "example_en": "Our team designed a digital doll for kids.", "example_zh": "我们的团队为孩子们设计了一个数字玩偶。", "gloss": "n. 玩偶，玩具娃娃", "reviewed": "pass"}
+{"word": "dollar", "example_en": "The budget report shows a surplus of one dollar.", "example_zh": "预算报告显示有一个美元的盈余。", "gloss": "n. 元（美国、加拿大、澳大利亚等国货币单位）", "reviewed": "pass"}
 {"word": "domestic", "example_en": "We focus on domestic markets for our AI solutions.", "example_zh": "我们专注于国内市场提供我们的AI解决方案。", "gloss": "adj. 国内的；家（庭）的，家用的；驯养的", "reviewed": "pass"}
 {"word": "donate", "example_en": "Our company plans to donate software licenses to schools.", "example_zh": "我们的公司计划向学校捐赠软件许可证。", "gloss": "v. 捐赠，赠送", "reviewed": "pass"}
 {"word": "door", "example_en": "Make sure to close the door when you leave the office.", "example_zh": "离开办公室时，请确保关上门。", "gloss": "n. 门", "reviewed": "pass"}
@@ -1021,6 +1038,7 @@
 {"word": "drum", "example_en": "The server room sounded like a drum during maintenance.", "example_zh": "服务器房间在维护期间听起来像鼓。", "gloss": "n. 鼓", "reviewed": "pass"}
 {"word": "drunk", "example_en": "We can't afford to have a drunk employee on-site.", "example_zh": "我们不能允许有醉酒员工在现场工作。", "gloss": "adj. 醉的", "reviewed": "pass"}
 {"word": "dry", "example_en": "Make sure to dry the data after processing it.", "example_zh": "确保在处理后将数据弄干。", "gloss": "v. 使…干；弄干；擦干 adj. 干的；干燥的", "reviewed": "pass"}
+{"word": "duck", "example_en": "The software's logo features a cute duck mascot.", "example_zh": "这个软件的标志上有一个可爱的鸭子吉祥物。", "gloss": "n. 鸭子", "reviewed": "pass"}
 {"word": "due", "example_en": "The project report is due by the end of the week.", "example_zh": "项目报告必须在本周末前提交。", "gloss": "adj. 预期的；约定的", "reviewed": "pass"}
 {"word": "dull", "example_en": "The presentation was dull, lacking engaging visuals.", "example_zh": "演示文稿很单调，缺乏吸引人的视觉效果。", "gloss": "adj. 阴暗的；单调无味的；迟钝的", "reviewed": "pass"}
 {"word": "dumpling", "example_en": "The team enjoyed dumpling snacks during the late meeting.", "example_zh": "团队在晚会期间享用了饺子小吃。", "gloss": "n. 饺子", "reviewed": "pass"}
@@ -1059,6 +1077,7 @@
 {"word": "effect", "example_en": "The new algorithm had a positive effect on processing speed.", "example_zh": "新算法对处理速度产生了积极的效果。", "gloss": "n. 效果；作用", "reviewed": "pass"}
 {"word": "effective", "example_en": "The new security measures are effective against potential threats.", "example_zh": "新安全措施对潜在威胁是有效的。", "gloss": "adj. 有效的，生效的", "reviewed": "pass"}
 {"word": "effort", "example_en": "It took a significant effort to optimize the application’s performance.", "example_zh": "优化应用程序性能需要付出很大的努力。", "gloss": "n. 努力，艰难的尝试", "reviewed": "pass"}
+{"word": "egg", "example_en": "We use an egg timer to monitor our build process.", "example_zh": "我们用一个蛋计时器来监控构建过程。", "gloss": "n. 蛋；卵", "reviewed": "pass"}
 {"word": "either", "example_en": "You can choose either the cloud or on-premises solution for deployment.", "example_zh": "您可以选择云或本地解决方案进行部署。", "gloss": "adj. 两方任一方的；二者之一 conj. 二者之一；要么…… adv. （用于否定句或短语后）也", "reviewed": "pass"}
 {"word": "elder", "example_en": "The elder team members mentor junior developers successfully.", "example_zh": "资深团队成员成功指导初级开发人员。", "gloss": "n. 长者；前辈", "reviewed": "pass"}
 {"word": "elderly", "example_en": "We developed an application to assist the elderly with technology.", "example_zh": "我们开发了一款应用程序，以帮助老年人使用技术。", "gloss": "adj. 年长的，上了年纪的", "reviewed": "pass"}
@@ -1279,6 +1298,7 @@
 {"word": "float", "example_en": "The application will float notifications on the screen.", "example_zh": "该应用程序将在屏幕上浮动通知。", "gloss": "vi. 漂浮，浮动", "reviewed": "pass"}
 {"word": "flood", "example_en": "Heavy rain can flood the data center quickly.", "example_zh": "大雨可以迅速淹没数据中心。", "gloss": "n. 洪水 vt. 淹没，使泛滥", "reviewed": "pass"}
 {"word": "floor", "example_en": "Our meeting is on the third floor of the building.", "example_zh": "我们的会议在大楼的三楼。", "gloss": "n. 地面，地板. （楼房的）层", "reviewed": "pass"}
+{"word": "flour", "example_en": "The cafeteria serves pizza made with high-quality flour.", "example_zh": "自助餐厅提供用优质面粉制作的披萨。", "gloss": "n. 面粉，粉", "reviewed": "pass"}
 {"word": "flow", "example_en": "Data will flow through the API seamlessly.", "example_zh": "数据将无缝流经API。", "gloss": "vi. 流动", "reviewed": "pass"}
 {"word": "flower", "example_en": "The office has a flower arrangement for decoration.", "example_zh": "办公室有一个花卉装饰。", "gloss": "n. 花", "reviewed": "pass"}
 {"word": "flu", "example_en": "The flu outbreak caused many employees to stay home.", "example_zh": "流感疫情导致许多员工留在家中。", "gloss": "n. 流行性感冒", "reviewed": "pass"}
@@ -1330,6 +1350,7 @@
 {"word": "fragile", "example_en": "The fragile data must be protected with strong security measures.", "example_zh": "这些易碎的数据必须使用强有力的安全措施保护。", "gloss": "adj. 易碎的，易损的", "reviewed": "pass"}
 {"word": "fragrant", "example_en": "The fragrant coffee helps boost our team's productivity.", "example_zh": "芳香的咖啡帮助提升我们团队的生产力。", "gloss": "adj. 香的，芳香的", "reviewed": "pass"}
 {"word": "framework", "example_en": "We are implementing a new framework for our software development.", "example_zh": "我们正在为软件开发实施一个新的框架。", "gloss": "n. （建筑物）框架，结构", "reviewed": "pass"}
+{"word": "franc", "example_en": "The company budget is set in Swiss franc for clarity.", "example_zh": "公司预算以瑞士法郎制定，以确保清晰。", "gloss": "n. 法郎", "reviewed": "pass"}
 {"word": "France", "example_en": "Our company is expanding its services to France next year.", "example_zh": "我们的公司明年将扩展服务到法国。", "gloss": "n. 法国", "reviewed": "pass"}
 {"word": "free", "example_en": "You can access the free trial version of the software now.", "example_zh": "你现在可以访问该软件的免费试用版。", "gloss": "adj. 自由，空闲的；免费的", "reviewed": "pass"}
 {"word": "freedom", "example_en": "Developers enjoy the freedom to innovate in their projects.", "example_zh": "开发人员在项目中享有创新的自由。", "gloss": "n. 自由", "reviewed": "pass"}
@@ -1355,6 +1376,7 @@
 {"word": "frontier", "example_en": "AI development is pushing the frontier of technology.", "example_zh": "人工智能的发展正在推动技术的前沿。", "gloss": "n. 前沿，边界；前线", "reviewed": "pass"}
 {"word": "frost", "example_en": "The server room temperature dropped, causing frost.", "example_zh": "服务器机房温度下降，导致出现霜冻。", "gloss": "n. 霜", "reviewed": "pass"}
 {"word": "fruit", "example_en": "The fruit of our labor is this successful app launch.", "example_zh": "我们努力的果实就是这个成功的应用发布。", "gloss": "n. 水果；果实", "reviewed": "pass"}
+{"word": "fry", "example_en": "We can't fry data, but we analyze it thoroughly.", "example_zh": "我们不能油炸数据，但我们会彻底分析。", "gloss": "vt. 用油煎；用油炸", "reviewed": "pass"}
 {"word": "fuel", "example_en": "Innovation serves as the fuel for our tech growth.", "example_zh": "创新是我们技术增长的燃料。", "gloss": "n. 燃料", "reviewed": "pass"}
 {"word": "full", "example_en": "The server's storage is now full and needs upgrading.", "example_zh": "服务器的存储现在已满，需要升级。", "gloss": "adj. 满的，充满的；完全的", "reviewed": "pass"}
 {"word": "fun", "example_en": "The team-building event was a fun way to bond.", "example_zh": "团队建设活动是一个有趣的增进联系的方式。", "gloss": "n. 有趣的事，娱乐，玩笑", "reviewed": "pass"}
@@ -1571,6 +1593,7 @@
 {"word": "host", "example_en": "We will host a webinar on cloud security next week.", "example_zh": "我们下周将主办一个关于云安全的网络研讨会。", "gloss": "n. 主人；节目主持人 v. 主办，主持", "reviewed": "pass"}
 {"word": "hostess", "example_en": "The project manager acted as the hostess for the meeting.", "example_zh": "项目经理在会议上充当女主人。", "gloss": "n. 女主人", "reviewed": "pass"}
 {"word": "hot", "example_en": "The latest software update includes hot features for users.", "example_zh": "最新的软件更新包含了热特性供用户使用。", "gloss": "adj. 热的", "reviewed": "pass"}
+{"word": "hotdog", "example_en": "I grabbed a hotdog during the tech conference break.", "example_zh": "我在技术大会的休息时间吃了一个热狗。", "gloss": "n. 热狗（红肠面包）", "reviewed": "pass"}
 {"word": "hotel", "example_en": "The conference will be held at a downtown hotel.", "example_zh": "会议将在市中心的一家酒店举行。", "gloss": "n. 旅馆，饭店，宾馆", "reviewed": "pass"}
 {"word": "hour", "example_en": "I spent an hour debugging the application yesterday.", "example_zh": "我昨天花了一个小时调试应用程序。", "gloss": "n. 小时", "reviewed": "pass"}
 {"word": "house", "example_en": "Our company plans to house the new servers in a data center.", "example_zh": "我们公司计划在数据中心安置新的服务器。", "gloss": "n. 房子；住宅 vt. 给…提供住房；收藏", "reviewed": "pass"}
@@ -1747,6 +1770,7 @@
 {"word": "kill", "example_en": "We need to kill the process to free up resources.", "example_zh": "我们需要终止该进程以释放资源。", "gloss": "v. 杀死，弄死", "reviewed": "pass"}
 {"word": "kilo", "example_en": "The data center consumes more than one kilo of power.", "example_zh": "数据中心消耗超过一千克的电力。", "gloss": "n. 千克；千米", "reviewed": "pass"}
 {"word": "kilogram", "example_en": "The data center uses one kilogram of cooling gel.", "example_zh": "数据中心使用了一千克的冷却胶。", "gloss": "n. 千克", "reviewed": "pass"}
+{"word": "kilometre", "example_en": "The server room is located one kilometre away.", "example_zh": "服务器房间距离这里有一千米。", "gloss": "n. 千米（公里）", "reviewed": "pass"}
 {"word": "kind", "example_en": "Being kind to teammates fosters better collaboration.", "example_zh": "对队友友好的态度促进了更好的合作。", "gloss": "n. 种；类 adj. 善良，友好的", "reviewed": "pass"}
 {"word": "kindergarten", "example_en": "Our company supports coding programs for kindergarten students.", "example_zh": "我们公司支持幼儿园学生的编程项目。", "gloss": "n. 幼儿园", "reviewed": "pass"}
 {"word": "kindness", "example_en": "Her kindness helped resolve the team's conflicts quickly.", "example_zh": "她的善良帮助迅速解决了团队的冲突。", "gloss": "n. 仁慈；善良", "reviewed": "pass"}
@@ -1766,6 +1790,7 @@
 {"word": "ladder", "example_en": "Climbing the career ladder takes hard work and resilience.", "example_zh": "攀登职业阶梯需要努力和韧性。", "gloss": "n. 梯子", "reviewed": "pass"}
 {"word": "lady", "example_en": "The project manager is a skilled lady in tech.", "example_zh": "项目经理是一位在技术领域的优秀女士。", "gloss": "n. 女士，夫人", "reviewed": "pass"}
 {"word": "lake", "example_en": "We analyzed data from the lake's water quality sensors.", "example_zh": "我们分析了湖泊水质传感器的数据。", "gloss": "n. 湖", "reviewed": "pass"}
+{"word": "lamb", "example_en": "The lamb data is essential for our machine learning model.", "example_zh": "羊的数据对我们的机器学习模型至关重要。", "gloss": "n. 羔羊", "reviewed": "pass"}
 {"word": "lame", "example_en": "The software's lame security features need immediate updates.", "example_zh": "该软件的安全功能很差，需要立即更新。", "gloss": "adj. 跛的，瘸的，残废的", "reviewed": "pass"}
 {"word": "lamp", "example_en": "A smart lamp can be controlled via a mobile app.", "example_zh": "智能灯可以通过手机应用程序控制。", "gloss": "n. 灯，油灯；光源", "reviewed": "pass"}
 {"word": "land", "example_en": "The drone will land safely after completing its mission.", "example_zh": "无人机在完成任务后将安全着陆。", "gloss": "n. 陆地，土地 v. 登岸（陆）降落", "reviewed": "pass"}
@@ -1941,6 +1966,7 @@
 {"word": "message", "example_en": "I received a message about the system update.", "example_zh": "我收到了关于系统更新的消息。", "gloss": "n. 消息", "reviewed": "pass"}
 {"word": "metal", "example_en": "The server chassis is made of durable metal.", "example_zh": "服务器机箱由耐用的金属制成。", "gloss": "n. 金属 adj. 金属制成的", "reviewed": "pass"}
 {"word": "method", "example_en": "We need a new method for data analysis.", "example_zh": "我们需要一种新的数据分析方法。", "gloss": "n. 方法，办法", "reviewed": "pass"}
+{"word": "metre", "example_en": "The cable length must not exceed one metre for safety.", "example_zh": "电缆长度不得超过一米以确保安全。", "gloss": "n. 米，公尺", "reviewed": "pass"}
 {"word": "microscope", "example_en": "The lab uses a microscope for detailed analysis.", "example_zh": "实验室使用显微镜进行详细分析。", "gloss": "n. 显微镜", "reviewed": "pass"}
 {"word": "microwave", "example_en": "We use a microwave to quickly heat lunch.", "example_zh": "我们用微波炉快速加热午餐。", "gloss": "n. 微波", "reviewed": "pass"}
 {"word": "middle", "example_en": "She works in the middle of the project team.", "example_zh": "她在项目团队的中间工作。", "gloss": "n. 中间；当中；中级的", "reviewed": "pass"}
@@ -1979,6 +2005,7 @@
 {"word": "modest", "example_en": "He has a modest approach to solving complex problems.", "example_zh": "他对解决复杂问题采取谦虚的态度。", "gloss": "adj. 谦虚的；谦逊的", "reviewed": "pass"}
 {"word": "Mom", "example_en": "My mom always supports my career in tech.", "example_zh": "我妈妈总是支持我在科技领域的职业。", "gloss": "n. 妈妈", "reviewed": "pass"}
 {"word": "moment", "example_en": "At this moment, we are deploying the new feature.", "example_zh": "此时，我们正在部署新功能。", "gloss": "n. 片刻，瞬间", "reviewed": "pass"}
+{"word": "mommy", "example_en": "During the meeting, I shared my experiences as a working parent, not just mommy.", "example_zh": "在会议上，我分享了作为职业父母的经历，而不仅仅是妈妈。", "gloss": "n. 妈妈（美）", "reviewed": "pass"}
 {"word": "money", "example_en": "Investing money in cloud infrastructure is essential.", "example_zh": "投资资金于云基础设施是至关重要的。", "gloss": "n. 钱；货币", "reviewed": "pass"}
 {"word": "monitor", "example_en": "We need to monitor the system for any anomalies.", "example_zh": "我们需要监控系统以发现任何异常情况。", "gloss": "n. （班级内的）班长 v. 监视，监控", "reviewed": "pass"}
 {"word": "monkey", "example_en": "The software team used a monkey algorithm for testing.", "example_zh": "软件团队使用猴子算法进行测试。", "gloss": "n. 猴子", "reviewed": "pass"}
@@ -2009,6 +2036,7 @@
 {"word": "mug", "example_en": "I drank coffee from my favorite mug during the meeting.", "example_zh": "我在会议期间喝了我最喜欢的大杯咖啡。", "gloss": "n. 大杯 vt. 对…行凶抢劫", "reviewed": "pass"}
 {"word": "multiply", "example_en": "We aim to multiply our user base by next quarter.", "example_zh": "我们的目标是在下个季度使用户数量成倍增加。", "gloss": "vt. 乘；使相乘；成倍地增加", "reviewed": "pass"}
 {"word": "mum", "example_en": "The coder often talks to his mum about tech.", "example_zh": "这位程序员经常和他的妈妈谈论技术。", "gloss": "n. （口语）妈妈", "reviewed": "pass"}
+{"word": "mummy", "example_en": "The mummy effect is a known issue in AI models.", "example_zh": "木乃伊效应是人工智能模型中的一个已知问题。", "gloss": "n. 木乃伊；妈妈", "reviewed": "pass"}
 {"word": "murder", "example_en": "We must not murder the user experience with poor design.", "example_zh": "我们绝不能让糟糕的设计谋杀用户体验。", "gloss": "vt. 谋杀", "reviewed": "pass"}
 {"word": "muscle", "example_en": "You need muscle memory to code efficiently.", "example_zh": "你需要肌肉记忆才能高效编程。", "gloss": "n. 肌肉", "reviewed": "pass"}
 {"word": "museum", "example_en": "The tech museum showcases innovations in artificial intelligence.", "example_zh": "科技博物馆展示了人工智能的创新。", "gloss": "n. 博物馆，博物院", "reviewed": "pass"}
@@ -2270,6 +2298,7 @@
 {"word": "penalty", "example_en": "The software team faced a penalty for missing the deadline.", "example_zh": "软件团队因错过截止日期而面临处罚。", "gloss": "n. 处罚；刑罚，罚款，【体】犯规的处罚；罚球", "reviewed": "pass"}
 {"word": "pence", "example_en": "The budget report included costs in pence for accuracy.", "example_zh": "预算报告为了准确性包括了便士的成本。", "gloss": "n. 便士（penny 的复数）", "reviewed": "pass"}
 {"word": "pencil", "example_en": "He used a pencil to sketch ideas for the new app.", "example_zh": "他用铅笔草拟新应用程序的想法。", "gloss": "n. 铅笔", "reviewed": "pass"}
+{"word": "pencil-box", "example_en": "I keep my design sketches in a pencil-box on my desk.", "example_zh": "我把设计草图放在桌子上的铅笔盒里。", "gloss": "n. 铅笔盒", "reviewed": "pass"}
 {"word": "penny", "example_en": "Every penny counts when budgeting for the software project.", "example_zh": "在软件项目预算中，每一便士都很重要。", "gloss": "n. （英）便士；美分", "reviewed": "pass"}
 {"word": "pension", "example_en": "The company offers a pension plan for long-term employees.", "example_zh": "公司为长期员工提供养老金计划。", "gloss": "n. 养老金", "reviewed": "pass"}
 {"word": "people", "example_en": "The conference gathered people from various tech industries.", "example_zh": "会议吸引了来自各个科技行业的人。", "gloss": "n. 人，人们；人民", "reviewed": "pass"}
@@ -2374,6 +2403,7 @@
 {"word": "popular", "example_en": "AI chatbots have become increasingly popular in customer service.", "example_zh": "人工智能聊天机器人在客户服务中变得越来越受欢迎。", "gloss": "adj. 流行的，大众的，通俗的，受欢迎的", "reviewed": "pass"}
 {"word": "population", "example_en": "Our app targets a growing population of tech-savvy users.", "example_zh": "我们的应用程序瞄准了一个越来越多的技术精明用户群体。", "gloss": "n. 人口，人数", "reviewed": "pass"}
 {"word": "pork", "example_en": "The cafeteria offers pork dishes every Thursday.", "example_zh": "自助餐厅每周四提供猪肉菜肴。", "gloss": "n. 猪肉", "reviewed": "pass"}
+{"word": "porridge", "example_en": "Porridge is a great breakfast for busy developers.", "example_zh": "粥是忙碌开发者的理想早餐。", "gloss": "n. 稀饭，粥", "reviewed": "pass"}
 {"word": "port", "example_en": "Data is transferred via a secure port to ensure safety.", "example_zh": "数据通过一个安全的端口传输以确保安全。", "gloss": "n. 港口，码头", "reviewed": "pass"}
 {"word": "portable", "example_en": "Our team prefers using portable devices for meetings.", "example_zh": "我们的团队更喜欢在会议中使用便携设备。", "gloss": "adj. 手提的，便携式的", "reviewed": "pass"}
 {"word": "porter", "example_en": "The porter carried our equipment to the conference room.", "example_zh": "搬运工把我们的设备搬到了会议室。", "gloss": "n. （火车站或旅馆处的）搬运工", "reviewed": "pass"}
@@ -2391,6 +2421,7 @@
 {"word": "postman", "example_en": "The postman delivered our server hardware yesterday.", "example_zh": "邮递员昨天送来了我们的服务器硬件。", "gloss": "n. 邮递员", "reviewed": "pass"}
 {"word": "postpone", "example_en": "We had to postpone the launch due to technical issues.", "example_zh": "由于技术问题，我们不得不推迟发布。", "gloss": "vt. 推迟，延期", "reviewed": "pass"}
 {"word": "pot", "example_en": "We need a pot to hold the spare parts.", "example_zh": "我们需要一个锅来装备用零件。", "gloss": "n. 锅，壶，瓶，罐", "reviewed": "pass"}
+{"word": "potato", "example_en": "The new cafeteria menu features a delicious potato dish.", "example_zh": "新食堂菜单上有一道美味的土豆菜。", "gloss": "n. 土豆，马铃薯", "reviewed": "pass"}
 {"word": "potential", "example_en": "Our AI model has the potential to improve efficiency.", "example_zh": "我们的人工智能模型有潜力提高效率。", "gloss": "adj. 潜在的，可能的", "reviewed": "pass"}
 {"word": "pound", "example_en": "The server costs a pound per hour for cloud usage.", "example_zh": "服务器的云使用费用为每小时一英镑。", "gloss": "n. 磅；英镑", "reviewed": "pass"}
 {"word": "pour", "example_en": "You can pour data into the machine learning model easily.", "example_zh": "你可以轻松地将数据倾倒到机器学习模型中。", "gloss": "v. 倾倒，灌；倾泻，不断流出；（雨）倾盆而下", "reviewed": "pass"}
@@ -2476,6 +2507,7 @@
 {"word": "punctual", "example_en": "Being punctual is important for our daily meetings.", "example_zh": "准时参加我们的日常会议很重要。", "gloss": "adj. 准时的", "reviewed": "pass"}
 {"word": "punish", "example_en": "We must not punish employees for honest mistakes.", "example_zh": "我们不能因为诚实的错误而惩罚员工。", "gloss": "v. 惩罚，处罚", "reviewed": "pass"}
 {"word": "punishment", "example_en": "The punishment for data breaches can be severe.", "example_zh": "数据泄露的惩罚可能会很严厉。", "gloss": "n. 惩罚", "reviewed": "pass"}
+{"word": "pupil", "example_en": "Each pupil in the training session received a certificate.", "example_zh": "培训课程中的每位学生都获得了一张证书。", "gloss": "n. （小）学生", "reviewed": "pass"}
 {"word": "purchase", "example_en": "We need to purchase new servers for our project.", "example_zh": "我们需要为我们的项目采购新的服务器。", "gloss": "v. 购买，采购", "reviewed": "pass"}
 {"word": "pure", "example_en": "The data must be pure to ensure accurate results.", "example_zh": "数据必须是纯净的，以确保结果准确。", "gloss": "adj. 纯的，不掺杂的", "reviewed": "pass"}
 {"word": "purple", "example_en": "The user interface features a purple accent color.", "example_zh": "用户界面采用紫色的强调色。", "gloss": "adj. 紫色的 n. 紫色", "reviewed": "pass"}
@@ -2776,6 +2808,7 @@
 {"word": "setting", "example_en": "The software has a user-friendly setting for customization.", "example_zh": "该软件有一个用户友好的设置用于自定义。", "gloss": "n. 环境，背景；舞台布景", "reviewed": "pass"}
 {"word": "settle", "example_en": "We need to settle the budget before starting the project.", "example_zh": "我们需要在启动项目之前确定预算。", "gloss": "v. 安家，定居；解决；安排", "reviewed": "pass"}
 {"word": "settlement", "example_en": "The team reached a settlement on the project timeline.", "example_zh": "团队对项目时间表达成了协议。", "gloss": "n. 新拓居地；（美）部落，村落", "reviewed": "pass"}
+{"word": "settler", "example_en": "The software team is like a settler in uncharted territory.", "example_zh": "软件团队就像是在未知领域的开拓者。", "gloss": "n. 移居者，开拓者", "reviewed": "pass"}
 {"word": "several", "example_en": "We have several projects lined up for this quarter.", "example_zh": "我们这个季度有几个项目排定。", "gloss": "pron. 几个，数个 adj. 若干", "reviewed": "pass"}
 {"word": "severe", "example_en": "The server outage caused severe disruptions in service.", "example_zh": "服务器故障导致服务严重中断。", "gloss": "adj. 极为恶劣的，十分严重的；严厉的", "reviewed": "pass"}
 {"word": "sew", "example_en": "We need to sew together the code patches for deployment.", "example_zh": "我们需要将代码补丁缝合在一起以进行部署。", "gloss": "vi. 缝，缝制；缝补；缝纫", "reviewed": "pass"}
@@ -2789,11 +2822,13 @@
 {"word": "shame", "example_en": "It’s a shame that we missed the project deadline.", "example_zh": "很遗憾我们错过了项目截止日期。", "gloss": "n. 遗憾的事；羞愧", "reviewed": "pass"}
 {"word": "shape", "example_en": "We aim to shape our product based on user feedback.", "example_zh": "我们的目标是根据用户反馈来塑造我们的产品。", "gloss": "n. 形状，外形 v. 使成型，制造，塑造", "reviewed": "pass"}
 {"word": "share", "example_en": "Let’s share our resources to improve team collaboration.", "example_zh": "让我们共享资源以改善团队合作。", "gloss": "vt. 分享，共同使用", "reviewed": "pass"}
+{"word": "shark", "example_en": "The security expert is a shark in cybersecurity strategies.", "example_zh": "这位安全专家在网络安全策略方面是一位高手。", "gloss": "n. 鲨鱼", "reviewed": "pass"}
 {"word": "sharp", "example_en": "We need a sharp focus on security in our applications.", "example_zh": "我们需要在应用程序中对安全性有清晰的关注。", "gloss": "adj. 锋利的，尖的", "reviewed": "pass"}
 {"word": "sharpen", "example_en": "We must sharpen our skills to stay competitive in AI.", "example_zh": "我们必须提升技能以保持在人工智能领域的竞争力。", "gloss": "v. （使）变锐利，削尖", "reviewed": "pass"}
 {"word": "shave", "example_en": "I always shave before important client meetings.", "example_zh": "在重要的客户会议之前，我总是刮胡子。", "gloss": "v. 刮（脸，胡子）", "reviewed": "pass"}
 {"word": "shaver", "example_en": "He bought a new electric shaver for convenience.", "example_zh": "为了方便，他买了一台新的电动剃须刀。", "gloss": "n. 电动剃须刀", "reviewed": "pass"}
 {"word": "she", "example_en": "She developed the software that improved our security.", "example_zh": "她开发了提高我们安全性的软件下载。", "gloss": "pron. 她", "reviewed": "pass"}
+{"word": "sheep", "example_en": "Data analysts must not follow the sheep mentality blindly.", "example_zh": "数据分析师不能盲目跟随羊群心态。", "gloss": "n. （绵）羊", "reviewed": "pass"}
 {"word": "sheet", "example_en": "I printed the project plan on a large sheet of paper.", "example_zh": "我在一张大薄纸上打印了项目计划。", "gloss": "n. 成幅的薄片，薄板", "reviewed": "pass"}
 {"word": "shelf", "example_en": "We placed the new servers on the top shelf.", "example_zh": "我们把新的服务器放在了最上面的架子上。", "gloss": "n. 架子；搁板；格层；礁；陆架", "reviewed": "pass"}
 {"word": "shelter", "example_en": "The data center acts as a shelter for our information.", "example_zh": "数据中心作为我们信息的隐蔽处。", "gloss": "n. 掩蔽；隐蔽处", "reviewed": "pass"}
@@ -2802,10 +2837,12 @@
 {"word": "ship", "example_en": "We need to ship the product by the end of the week.", "example_zh": "我们需要在本周末之前发货。", "gloss": "n. 船，轮船 vi. 用船装运", "reviewed": "pass"}
 {"word": "shirt", "example_en": "He wore a formal shirt for the product launch.", "example_zh": "他在产品发布会上穿了一件正式的衬衫。", "gloss": "n. 男衬衫", "reviewed": "pass"}
 {"word": "shock", "example_en": "The sudden server outage will shock the team.", "example_zh": "突如其来的服务器故障会让团队感到震惊。", "gloss": "vt. 使震惊", "reviewed": "pass"}
+{"word": "shoe", "example_en": "Make sure your software is a perfect fit, like a shoe.", "example_zh": "确保你的软件像鞋子一样合身。", "gloss": "n. 鞋", "reviewed": "pass"}
 {"word": "shoot", "example_en": "We need to shoot for a faster response time in support.", "example_zh": "我们需要追求更快的支持响应时间。", "gloss": "v. 射击，射中，发射；（植物）发芽 n. 嫩枝，苗，芽", "reviewed": "pass"}
 {"word": "shop", "example_en": "I like to shop for tech gadgets during sales.", "example_zh": "我喜欢在促销期间购买科技小玩意儿。", "gloss": "vi. 买东西 n. 商店，车间", "reviewed": "pass"}
 {"word": "shopkeeper", "example_en": "The shopkeeper offered discounts on bulk software purchases.", "example_zh": "店主对批量软件购买提供折扣。", "gloss": "n. 店主，零售商人", "reviewed": "pass"}
 {"word": "shopping", "example_en": "We are shopping for new laptops for our team.", "example_zh": "我们正在为团队购买新笔记本电脑。", "gloss": "n. 买东西", "reviewed": "pass"}
+{"word": "shore", "example_en": "Our cloud services are like a shore for your data needs.", "example_zh": "我们的云服务就像是满足你数据需求的岸。", "gloss": "n. 滨，岸", "reviewed": "pass"}
 {"word": "short", "example_en": "The deadline for the project is surprisingly short.", "example_zh": "这个项目的截止日期出乎意料地短。", "gloss": "adj. 短的；矮的", "reviewed": "pass"}
 {"word": "shortcoming", "example_en": "The main shortcoming of our current system is speed.", "example_zh": "我们当前系统的主要缺点是速度。", "gloss": "n. 缺点，短处", "reviewed": "pass"}
 {"word": "shortly", "example_en": "The new software update will be released shortly.", "example_zh": "新的软件更新将很快发布。", "gloss": "adv. 不久", "reviewed": "pass"}
@@ -2826,6 +2863,7 @@
 {"word": "sidewalk", "example_en": "Our office is right next to the busy sidewalk.", "example_zh": "我们的办公室就在繁忙的人行道旁边。", "gloss": "n. 人行道", "reviewed": "pass"}
 {"word": "sigh", "example_en": "She let out a sigh after fixing the bug.", "example_zh": "她修复错误后叹了口气。", "gloss": "vi. 叹息；叹气", "reviewed": "pass"}
 {"word": "sight", "example_en": "The new cloud infrastructure is a remarkable sight.", "example_zh": "新的云基础设施是一幅了不起的景象。", "gloss": "n. 情景，风景；视力", "reviewed": "pass"}
+{"word": "sightseeing", "example_en": "The conference included sightseeing opportunities for attendees.", "example_zh": "会议为与会者提供了观光的机会。", "gloss": "n. 游览，观光", "reviewed": "pass"}
 {"word": "sign", "example_en": "Make sure to sign the contract before submission.", "example_zh": "提交前请确保签署合同。", "gloss": "n. 符号，标记；招牌；迹象 v. 签名，签署", "reviewed": "pass"}
 {"word": "signal", "example_en": "The system will signal when an error occurs.", "example_zh": "系统在出现错误时会发信号。", "gloss": "n. 信号，暗号 v. 发信号，示意", "reviewed": "pass"}
 {"word": "significance", "example_en": "Understanding data's significance helps improve our models.", "example_zh": "理解数据的重要性有助于改进我们的模型。", "gloss": "n. 重要性，意义", "reviewed": "pass"}
@@ -2851,6 +2889,8 @@
 {"word": "sit", "example_en": "Please sit down while we discuss the project.", "example_zh": "请坐下，我们来讨论这个项目。", "gloss": "vi. 坐", "reviewed": "pass"}
 {"word": "situation", "example_en": "The current situation requires immediate action from the team.", "example_zh": "当前的情况需要团队立即采取行动。", "gloss": "n. 形势，情况", "reviewed": "pass"}
 {"word": "size", "example_en": "We need to determine the size of the cloud storage.", "example_zh": "我们需要确定云存储的大小。", "gloss": "n. 尺寸，大小", "reviewed": "pass"}
+{"word": "skate", "example_en": "We need to skate through this project to meet deadlines.", "example_zh": "我们需要快速推进这个项目以满足截止日期。", "gloss": "vi. 溜冰，滑冰", "reviewed": "pass"}
+{"word": "ski", "example_en": "The team needs to ski down the learning curve quickly.", "example_zh": "团队需要快速滑下学习曲线。", "gloss": "n. 滑雪板 vi. 滑雪", "reviewed": "pass"}
 {"word": "skill", "example_en": "Data analysis is a crucial skill for this role.", "example_zh": "数据分析是这个角色的关键技能。", "gloss": "n. 技能，技巧", "reviewed": "pass"}
 {"word": "skillful", "example_en": "The skillful engineer solved the complex problem quickly.", "example_zh": "那位熟练的工程师迅速解决了复杂的问题。", "gloss": "adj. 熟练的，精湛的，灵巧的", "reviewed": "pass"}
 {"word": "skin", "example_en": "The software's skin was redesigned for better usability.", "example_zh": "软件的界面被重新设计以提高可用性。", "gloss": "n. 皮，皮肤；兽皮", "reviewed": "pass"}
@@ -2880,10 +2920,12 @@
 {"word": "smooth", "example_en": "We need a smooth integration process for the API.", "example_zh": "我们需要一个平坦的API集成过程。", "gloss": "adj. 光滑的；平坦的", "reviewed": "pass"}
 {"word": "snake", "example_en": "The data pipeline will snake through several databases.", "example_zh": "数据管道将蜿蜒穿过多个数据库。", "gloss": "n. 蛇 v. 蛇般爬行；蜿蜒行进", "reviewed": "pass"}
 {"word": "snap", "example_en": "He will snap the changes into the repository today.", "example_zh": "他今天将把更改迅速提交到代码库。", "gloss": "v. 发出劈啪声；猛地折断；猛咬", "reviewed": "pass"}
+{"word": "sneaker", "example_en": "I wore my favorite sneaker to the tech conference.", "example_zh": "我穿着我最喜欢的运动鞋参加科技会议。", "gloss": "n. （复）轻便运动鞋（美）", "reviewed": "pass"}
 {"word": "sneeze", "example_en": "Make sure to sneeze into your elbow at work.", "example_zh": "确保在工作时打喷嚏要用肘部。", "gloss": "v. 打喷嚏", "reviewed": "pass"}
 {"word": "sniff", "example_en": "I had to sniff the network logs for errors.", "example_zh": "我不得不仔细检查网络日志以查找错误。", "gloss": "v. 抽鼻子（哭，患感冒时）", "reviewed": "pass"}
 {"word": "snow", "example_en": "The team decided to work from home during the snow.", "example_zh": "团队决定在下雪期间居家办公。", "gloss": "n. 雪 vi. 下雪", "reviewed": "pass"}
 {"word": "snowball", "example_en": "The tech debt can snowball if not managed properly.", "example_zh": "如果不妥善管理，技术债务可能会滚雪球。", "gloss": "n. 雪球", "reviewed": "pass"}
+{"word": "snowman", "example_en": "The office holiday party featured a snowman decoration.", "example_zh": "办公室的节日派对上有一个雪人装饰。", "gloss": "n. 雪人", "reviewed": "pass"}
 {"word": "snowy", "example_en": "The snowy landscape inspired our latest AI project.", "example_zh": "雪白的风景激发了我们最新的AI项目。", "gloss": "adj. 雪（白）的；下雪的；多（积）雪的", "reviewed": "pass"}
 {"word": "so", "example_en": "I am so excited about this new software release.", "example_zh": "我对这个新软件发布感到如此兴奋。", "gloss": "adv. 如此，这么；非常；同样 conj. 因此，所以", "reviewed": "pass"}
 {"word": "soap", "example_en": "We use soap to clean our equipment regularly.", "example_zh": "我们定期使用肥皂清洁设备。", "gloss": "n. 肥皂", "reviewed": "pass"}
@@ -2893,11 +2935,14 @@
 {"word": "socialism", "example_en": "Some tech companies advocate for socialism in the workplace.", "example_zh": "一些科技公司在职场中提倡社会主义。", "gloss": "n. 社会主义", "reviewed": "pass"}
 {"word": "socialist", "example_en": "The socialist ideals influenced our company’s community programs.", "example_zh": "社会主义思想影响了我们公司的社区项目。", "gloss": "adj. 社会主义的 n. 社会主义者", "reviewed": "pass"}
 {"word": "society", "example_en": "We aim to improve society through innovative technology solutions.", "example_zh": "我们旨在通过创新技术解决方案改善社会。", "gloss": "n. 社会", "reviewed": "pass"}
+{"word": "sock", "example_en": "I found a sock under the desk while sorting cables.", "example_zh": "我在整理电缆时在桌子下找到了一个短袜。", "gloss": "n. 短袜", "reviewed": "pass"}
 {"word": "socket", "example_en": "Make sure the device is plugged into the right socket.", "example_zh": "确保设备插入正确的插座。", "gloss": "n. （电源）插座", "reviewed": "pass"}
+{"word": "sofa", "example_en": "The office has a sofa for informal team discussions.", "example_zh": "办公室有一个沙发供非正式的团队讨论使用。", "gloss": "n. （长）沙发", "reviewed": "pass"}
 {"word": "soft", "example_en": "The soft touch interface made the app easier to use.", "example_zh": "柔和的触摸界面使应用程序更易于使用。", "gloss": "adj. 软的，柔和的", "reviewed": "pass"}
 {"word": "software", "example_en": "The latest software update improves system security significantly.", "example_zh": "最新的软件更新显著提高了系统安全性。", "gloss": "n. 软件", "reviewed": "pass"}
 {"word": "soil", "example_en": "Data scientists analyze soil quality for agricultural AI models.", "example_zh": "数据科学家分析土壤质量以用于农业AI模型。", "gloss": "n. 土壤，土地", "reviewed": "pass"}
 {"word": "solar", "example_en": "We are developing solar-powered devices for our clients.", "example_zh": "我们正在为客户开发太阳能设备。", "gloss": "adj. 太阳的", "reviewed": "pass"}
+{"word": "soldier", "example_en": "Every developer must soldier through bugs to deliver quality.", "example_zh": "每个开发者都必须克服bug以交付高质量的产品。", "gloss": "n. 士兵，战士", "reviewed": "pass"}
 {"word": "solid", "example_en": "We need a solid plan before launching the new features.", "example_zh": "在推出新功能之前，我们需要一个结实的计划。", "gloss": "adj. 结实的，固体的 n. 固体", "reviewed": "pass"}
 {"word": "solution", "example_en": "Finding an efficient solution is key to our success.", "example_zh": "找到一个高效的解决方案是我们成功的关键。", "gloss": "n. 解答；解决（办法）", "reviewed": "pass"}
 {"word": "solve", "example_en": "Our team needs to solve this critical bug.", "example_zh": "我们的团队需要解决这个关键的漏洞。", "gloss": "vt. 解决", "reviewed": "pass"}
@@ -2951,6 +2996,7 @@
 {"word": "sponsor", "example_en": "Our company is looking for a sponsor for the hackathon.", "example_zh": "我们公司正在寻找黑客马拉松的赞助商。", "gloss": "n. 赞助者，赞助商", "reviewed": "pass"}
 {"word": "spoon", "example_en": "Use a spoon to measure the amount of sugar needed.", "example_zh": "使用勺子来测量所需的糖的量。", "gloss": "n. 匙，调羹", "reviewed": "pass"}
 {"word": "spoonful", "example_en": "Add a spoonful of salt to enhance the flavor.", "example_zh": "加入一匙盐以增强风味。", "gloss": "n. 一匙（的量）", "reviewed": "pass"}
+{"word": "sport", "example_en": "Team collaboration is a sport that requires practice.", "example_zh": "团队协作是一项需要练习的运动。", "gloss": "n. 体育运动，锻炼；（复，英）运动会", "reviewed": "pass"}
 {"word": "spot", "example_en": "I found a spot on the server that needed attention.", "example_zh": "我发现服务器上有一个需要关注的地方。", "gloss": "n. 斑点，污点；场所，地点 v. 沾上污渍，弄脏", "reviewed": "pass"}
 {"word": "spray", "example_en": "Please spray the cleaning solution on the keyboard.", "example_zh": "请在键盘上喷洒清洁剂。", "gloss": "n. & v. 水雾，喷雾（器）喷洒", "reviewed": "pass"}
 {"word": "spread", "example_en": "We need to spread awareness about cybersecurity best practices.", "example_zh": "我们需要传播网络安全最佳实践的意识。", "gloss": "v. 延伸；展开", "reviewed": "pass"}
@@ -2963,6 +3009,7 @@
 {"word": "staff", "example_en": "The staff collaborated on the new AI project proposal.", "example_zh": "全体职工共同协作制定新的人工智能项目提案。", "gloss": "n. 全体职工（雇员）", "reviewed": "pass"}
 {"word": "stage", "example_en": "We are entering the testing stage of our application.", "example_zh": "我们正在进入应用程序的测试阶段。", "gloss": "n. 舞台；阶段", "reviewed": "pass"}
 {"word": "stain", "example_en": "A coffee stain on the laptop can damage its components.", "example_zh": "笔记本电脑上的咖啡污点可能会损坏其组件。", "gloss": "n. 污点，污渍 v. 玷污，沾污", "reviewed": "pass"}
+{"word": "stair", "example_en": "The server room is one stair above the main office.", "example_zh": "服务器机房在主办公室的楼上。", "gloss": "n. 楼梯", "reviewed": "pass"}
 {"word": "stamp", "example_en": "Please stamp the approval on the project document.", "example_zh": "请在项目文件上盖章以示批准。", "gloss": "n. 邮票；印章，图章 v. 跺脚；盖章", "reviewed": "pass"}
 {"word": "stand", "example_en": "You must stand by your code during the review process.", "example_zh": "在审查过程中，你必须坚持自己的代码。", "gloss": "n. 站；立；停止；立场；地位；台；坛；摊 v. 站；立；起立；坐落；经受；持久", "reviewed": "pass"}
 {"word": "standard", "example_en": "Our product meets the industry standard for security.", "example_zh": "我们的产品符合行业安全标准。", "gloss": "n. 标准 adj. 标准的", "reviewed": "pass"}
@@ -2987,6 +3034,8 @@
 {"word": "step", "example_en": "Please step through the installation process carefully.", "example_zh": "请仔细按照安装步骤进行。", "gloss": "n. 脚步，台阶，梯级 vi. 走，跨步", "reviewed": "pass"}
 {"word": "stick", "example_en": "We need to stick to the project deadlines strictly.", "example_zh": "我们需要严格遵守项目截止日期。", "gloss": "vi. 粘住，钉住；坚持 n. 木棒（棍），枝条", "reviewed": "pass"}
 {"word": "still", "example_en": "The system is still running smoothly after the update.", "example_zh": "系统在更新后仍然运行顺畅。", "gloss": "adj. 不动的，平静的 adv. 仍然，还", "reviewed": "pass"}
+{"word": "stocking", "example_en": "The stocking issue was raised during the HR meeting.", "example_zh": "在HR会议上提到了长袜的问题。", "gloss": "n. 长统袜", "reviewed": "pass"}
+{"word": "stomach", "example_en": "Debugging can sometimes make my stomach feel uneasy.", "example_zh": "调试有时会让我感到不安。", "gloss": "n. 胃，胃部", "reviewed": "pass"}
 {"word": "stone", "example_en": "The old server room had a stone foundation.", "example_zh": "旧的服务器机房有一个石头基础。", "gloss": "n. 石头，石料", "reviewed": "pass"}
 {"word": "stop", "example_en": "We need to stop all processes before maintenance.", "example_zh": "我们需要在维护之前停止所有进程。", "gloss": "n. 停；（停车）站 v. 停，停止，阻止", "reviewed": "pass"}
 {"word": "storage", "example_en": "Cloud storage allows us to save data remotely.", "example_zh": "云存储让我们可以远程保存数据。", "gloss": "n. 贮藏；储存", "reviewed": "pass"}
@@ -3011,6 +3060,7 @@
 {"word": "structure", "example_en": "The structure of the code must be well-organized for maintenance.", "example_zh": "代码的结构必须经过良好组织以便于维护。", "gloss": "n. 结构；构造", "reviewed": "pass"}
 {"word": "struggle", "example_en": "Many startups struggle with funding in their early stages.", "example_zh": "许多初创公司在早期阶段与资金问题斗争。", "gloss": "vi. 斗争，奋斗，挣扎 n. 斗争，奋斗", "reviewed": "pass"}
 {"word": "stubborn", "example_en": "Being stubborn can sometimes hinder our project's progress.", "example_zh": "固执有时会阻碍我们项目的进展。", "gloss": "adj. 固执的，倔强的", "reviewed": "pass"}
+{"word": "student", "example_en": "Each student in the bootcamp is eager to learn.", "example_zh": "训练营中的每位学生都渴望学习。", "gloss": "n. 学生", "reviewed": "pass"}
 {"word": "studio", "example_en": "Our design studio is equipped with the latest technology.", "example_zh": "我们的设计工作室配备了最新的技术。", "gloss": "n. 工作室，演播室", "reviewed": "pass"}
 {"word": "study", "example_en": "To improve skills, we need to study industry trends regularly.", "example_zh": "为了提高技能，我们需要定期研究行业趋势。", "gloss": "v. 学习；研究 n. 书房", "reviewed": "pass"}
 {"word": "stuff", "example_en": "We need to organize all the stuff in the server room.", "example_zh": "我们需要整理服务器室里的所有东西。", "gloss": "n. 东西，材料", "reviewed": "pass"}
@@ -3030,6 +3080,7 @@
 {"word": "suffer", "example_en": "The system will suffer downtime during maintenance.", "example_zh": "系统在维护期间会遭受停机。", "gloss": "vi. 受苦，遭受", "reviewed": "pass"}
 {"word": "suffering", "example_en": "The team is suffering from constant server downtime.", "example_zh": "团队正在经历频繁的服务器停机。", "gloss": "n. 痛苦，苦难", "reviewed": "pass"}
 {"word": "sufficient", "example_en": "We have sufficient data to support our analysis.", "example_zh": "我们拥有足够的数据来支持我们的分析。", "gloss": "adj. 足够的，充分的", "reviewed": "pass"}
+{"word": "sugar", "example_en": "The report needs sugar-coating to attract investors.", "example_zh": "报告需要美化以吸引投资者。", "gloss": "n. 糖", "reviewed": "pass"}
 {"word": "suggest", "example_en": "I suggest we implement agile methodologies for development.", "example_zh": "我建议我们在开发中实施敏捷方法论。", "gloss": "vt. 建议，提议", "reviewed": "pass"}
 {"word": "suggestion", "example_en": "Her suggestion improved the overall project efficiency.", "example_zh": "她的建议提高了整个项目的效率。", "gloss": "n. 建议", "reviewed": "pass"}
 {"word": "suit", "example_en": "This programming language will suit our project requirements perfectly.", "example_zh": "这种编程语言非常适合我们的项目需求。", "gloss": "vt. 适合 n. 一套（衣服）", "reviewed": "pass"}
@@ -3094,6 +3145,8 @@
 {"word": "tape", "example_en": "We recorded the meeting on audio tape for reference.", "example_zh": "我们将会议录制在音频带上以备参考。", "gloss": "n. 磁带；录音带", "reviewed": "pass"}
 {"word": "target", "example_en": "Our main target is to improve user engagement.", "example_zh": "我们的主要目标是提高用户参与度。", "gloss": "n. & v. 目标，把…作为攻击目标", "reviewed": "pass"}
 {"word": "task", "example_en": "Completing this task will enhance our software's performance.", "example_zh": "完成这个任务将提升我们软件的性能。", "gloss": "n. 任务，工作", "reviewed": "pass"}
+{"word": "taste", "example_en": "You can taste the performance improvements in this update.", "example_zh": "你可以在这个更新中品尝到性能的提升。", "gloss": "n. 品尝，尝味；味道 vt. 品尝，尝味", "reviewed": "pass"}
+{"word": "tasty", "example_en": "The team enjoyed a tasty lunch after coding.", "example_zh": "团队在编码后享用了美味的午餐。", "gloss": "adj. 味道好的", "reviewed": "pass"}
 {"word": "tax", "example_en": "Understanding tax implications is crucial for startups.", "example_zh": "理解税收影响对初创公司至关重要。", "gloss": "n. 税，税款", "reviewed": "pass"}
 {"word": "taxi", "example_en": "I took a taxi to the tech conference downtown.", "example_zh": "我打出租车去市中心的科技会议。", "gloss": "n. 出租汽车", "reviewed": "pass"}
 {"word": "taxpayer", "example_en": "Every taxpayer should be aware of digital privacy laws.", "example_zh": "每个纳税人都应该了解数字隐私法。", "gloss": "n. 纳税人", "reviewed": "pass"}
@@ -3102,12 +3155,15 @@
 {"word": "teacher", "example_en": "Our data analyst acts as a teacher for interns.", "example_zh": "我们的数据分析师担任实习生的老师。", "gloss": "n. 教师，教员", "reviewed": "pass"}
 {"word": "team", "example_en": "Our team is focused on developing AI solutions.", "example_zh": "我们的团队专注于开发人工智能解决方案。", "gloss": "n. 队，组", "reviewed": "pass"}
 {"word": "teamwork", "example_en": "Effective teamwork enhances project delivery speed.", "example_zh": "有效的团队合作提高了项目交付速度。", "gloss": "n. 合作，协同工作", "reviewed": "pass"}
+{"word": "teapot", "example_en": "We have a unique teapot for our office tea breaks.", "example_zh": "我们的办公室茶歇有一个独特的茶壶。", "gloss": "n. 茶壶", "reviewed": "pass"}
 {"word": "tear", "example_en": "Please do not tear the confidential documents.", "example_zh": "请不要撕毁机密文件。", "gloss": "n. 眼泪 v. 扯破，撕开", "reviewed": "pass"}
 {"word": "tease", "example_en": "We like to tease each other during lunch breaks.", "example_zh": "我们喜欢在午餐休息时互相取笑。", "gloss": "v. 取笑，戏弄，寻开心", "reviewed": "pass"}
 {"word": "technical", "example_en": "She has strong technical skills in software engineering.", "example_zh": "她在软件工程方面拥有强大的技术能力。", "gloss": "adj. 技术的，工艺的", "reviewed": "pass"}
 {"word": "technique", "example_en": "Using the right technique is essential for coding efficiently.", "example_zh": "使用正确的技术对于高效编码至关重要。", "gloss": "n. 技术；技巧，方法", "reviewed": "pass"}
 {"word": "technology", "example_en": "Advancements in technology impact all industries today.", "example_zh": "技术的进步影响着今天所有行业。", "gloss": "n. 技术", "reviewed": "pass"}
+{"word": "teenager", "example_en": "The teenager developed a new app for gaming.", "example_zh": "这位青少年开发了一款游戏应用。", "gloss": "n. （13 – 19 岁的）青少年，十几岁的少年", "reviewed": "pass"}
 {"word": "telephone", "example_en": "You can telephone customer support for assistance.", "example_zh": "您可以拨打电话联系客服寻求帮助。", "gloss": "v. 打电话 n. 电话", "reviewed": "pass"}
+{"word": "telescope", "example_en": "The telescope helped us analyze satellite data efficiently.", "example_zh": "这台望远镜帮助我们高效分析卫星数据。", "gloss": "n. 望远镜", "reviewed": "pass"}
 {"word": "television", "example_en": "The television broadcast featured the latest tech innovations.", "example_zh": "电视节目播出了最新的科技创新。", "gloss": "n. 电视", "reviewed": "pass"}
 {"word": "tell", "example_en": "Please tell the team about the project updates.", "example_zh": "请告诉团队关于项目的最新进展。", "gloss": "vt. 告诉，讲述，吩咐", "reviewed": "pass"}
 {"word": "temperature", "example_en": "The server room's temperature must remain stable.", "example_zh": "服务器机房的温度必须保持稳定。", "gloss": "n. 温度", "reviewed": "pass"}
@@ -3126,6 +3182,7 @@
 {"word": "terror", "example_en": "The security breach caused terror among our clients.", "example_zh": "安全漏洞让我们的客户感到恐慌。", "gloss": "n. 恐惧，惊恐", "reviewed": "pass"}
 {"word": "test", "example_en": "We will test the new software before the launch.", "example_zh": "我们将在发布前测试新软件。", "gloss": "vt. & n. 测试，考查，试验", "reviewed": "pass"}
 {"word": "text", "example_en": "Always review the text for errors before submission.", "example_zh": "在提交之前，务必检查文本是否有错误。", "gloss": "n. 文本，课文", "reviewed": "pass"}
+{"word": "textbook", "example_en": "The new AI textbook provides excellent case studies.", "example_zh": "这本新的人工智能教科书提供了很好的案例研究。", "gloss": "n. 课本，教科书", "reviewed": "pass"}
 {"word": "than", "example_en": "This code is cleaner than the previous version.", "example_zh": "这段代码比之前的版本更简洁。", "gloss": "conj. 比", "reviewed": "pass"}
 {"word": "thank", "example_en": "I want to thank everyone for their hard work.", "example_zh": "我想感谢每个人的辛勤工作。", "gloss": "vt. 感谢，致谢，道谢 n. （复）感谢，谢意", "reviewed": "pass"}
 {"word": "thankful", "example_en": "The developers felt thankful for the timely feedback.", "example_zh": "开发者们对及时的反馈感到感谢。", "gloss": "adj. 感谢的，感激的", "reviewed": "pass"}
@@ -3175,6 +3232,7 @@
 {"word": "till", "example_en": "We will work on this project till the deadline approaches.", "example_zh": "我们将在这个项目上工作，直到截止日期临近。", "gloss": "conj. & prep. 直到，直到…为止", "reviewed": "pass"}
 {"word": "time", "example_en": "We need to time our deployment to avoid outages.", "example_zh": "我们需要测定部署时间以避免停机。", "gloss": "n. 时间；时期；钟点，次，回 vt. 测定…的时间，记录…的时间", "reviewed": "pass"}
 {"word": "timetable", "example_en": "Our project timetable outlines all key milestones.", "example_zh": "我们的项目时间表概述了所有关键里程碑。", "gloss": "n. （火车、公共汽车等）时间表；（学校）课表", "reviewed": "pass"}
+{"word": "tin", "example_en": "The tin of old hardware was recycled during the cleanup.", "example_zh": "清理过程中，旧硬件的罐头被回收了。", "gloss": "n. （英）罐头，听装", "reviewed": "pass"}
 {"word": "tiny", "example_en": "Every tiny detail in the code affects the overall performance.", "example_zh": "代码中的每个微小细节都会影响整体性能。", "gloss": "adj. 极小的，微小的", "reviewed": "pass"}
 {"word": "tip", "example_en": "He gave me a tip on optimizing our database queries.", "example_zh": "他给我一个关于优化数据库查询的建议。", "gloss": "n. & v. 顶端，尖端；告诫；提示（给）小费", "reviewed": "pass"}
 {"word": "tire", "example_en": "I don't want to tire the team with endless meetings.", "example_zh": "我不想让团队因无休止的会议而感到疲惫。", "gloss": "v. （使）疲劳，（使）厌倦", "reviewed": "pass"}
@@ -3198,6 +3256,7 @@
 {"word": "tonight", "example_en": "We will have a meeting tonight to finalize the project.", "example_zh": "我们今晚将开会以最终确定项目。", "gloss": "adv. & n. 今晚，今夜", "reviewed": "pass"}
 {"word": "too", "example_en": "The deadline is too tight for any major changes.", "example_zh": "截止日期对任何重大变更来说都太紧迫了。", "gloss": "adv. 也，还，又，太，过分，很，非常", "reviewed": "pass"}
 {"word": "tool", "example_en": "This tool helps developers automate testing processes.", "example_zh": "这个工具帮助开发人员自动化测试过程。", "gloss": "n. 工具，器具", "reviewed": "pass"}
+{"word": "tooth", "example_en": "The tooth of the gear broke during the test phase.", "example_zh": "齿轮的一个齿在测试阶段断了。", "gloss": "n. 牙齿", "reviewed": "pass"}
 {"word": "toothache", "example_en": "He couldn't focus on coding due to his toothache.", "example_zh": "由于牙痛，他无法专注于编码。", "gloss": "n. 牙痛", "reviewed": "pass"}
 {"word": "top", "example_en": "Our cloud service reached the top of the market.", "example_zh": "我们的云服务达到了市场的顶端。", "gloss": "n. 顶部，（物体的）上面", "reviewed": "pass"}
 {"word": "topic", "example_en": "The main topic of discussion was cybersecurity strategies.", "example_zh": "讨论的主要话题是网络安全策略。", "gloss": "n. 题目，话题", "reviewed": "pass"}
@@ -3279,6 +3338,7 @@
 {"word": "unbearable", "example_en": "The noise from the servers became unbearable during maintenance.", "example_zh": "在维护期间，服务器的噪音变得难以忍受。", "gloss": "adj. 难耐的，无法接受的", "reviewed": "pass"}
 {"word": "unbelievable", "example_en": "The speed of the new AI model is simply unbelievable.", "example_zh": "新AI模型的速度简直难以置信。", "gloss": "adj. 难以置信的", "reviewed": "pass"}
 {"word": "uncertain", "example_en": "We are uncertain about the project's timeline due to delays.", "example_zh": "由于延误，我们对项目的时间表感到不确定。", "gloss": "adj. 不确定的", "reviewed": "pass"}
+{"word": "uncle", "example_en": "My uncle suggested a new framework for our project.", "example_zh": "我叔叔建议我们项目使用一个新框架。", "gloss": "n. 叔，伯，舅，姑夫，姨父", "reviewed": "pass"}
 {"word": "uncomfortable", "example_en": "The chair in the meeting room is quite uncomfortable for long sessions.", "example_zh": "会议室里的椅子在长时间会议中非常不舒服。", "gloss": "adj. 令人不舒服的", "reviewed": "pass"}
 {"word": "unconditional", "example_en": "The new policy provides unconditional support for remote workers.", "example_zh": "新政策为远程工作者提供无条件的支持。", "gloss": "adj. 无条件，绝对的", "reviewed": "pass"}
 {"word": "unconscious", "example_en": "The system became unconscious during the heavy load test.", "example_zh": "系统在重载测试期间变得不响应。", "gloss": "adj. 昏迷，不省人事的", "reviewed": "pass"}
@@ -3340,6 +3400,7 @@
 {"word": "vary", "example_en": "The results may vary based on the input data.", "example_zh": "结果可能会根据输入数据而变化。", "gloss": "v. 变化，不同；使多样化", "reviewed": "pass"}
 {"word": "vase", "example_en": "The office has a vase filled with fresh flowers.", "example_zh": "办公室里有一个装满鲜花的花瓶。", "gloss": "n. （花）瓶；瓶饰", "reviewed": "pass"}
 {"word": "vast", "example_en": "The company has a vast amount of user data stored.", "example_zh": "公司存储了大量用户数据。", "gloss": "adj. 巨大的，广阔的", "reviewed": "pass"}
+{"word": "vegetable", "example_en": "The data center's cafeteria serves fresh vegetable options daily.", "example_zh": "数据中心的自助餐厅每天提供新鲜的蔬菜选项。", "gloss": "n. 蔬菜", "reviewed": "pass"}
 {"word": "vehicle", "example_en": "The new software acts as a vehicle for automation.", "example_zh": "新软件作为自动化的工具。", "gloss": "n. 交通工具，车辆", "reviewed": "pass"}
 {"word": "version", "example_en": "Make sure to update to the latest version of the software.", "example_zh": "确保更新到软件的最新版本。", "gloss": "n. 变体，变种，改写本", "reviewed": "pass"}
 {"word": "vertical", "example_en": "The application features a vertical navigation menu.", "example_zh": "该应用程序具有垂直导航菜单。", "gloss": "adj. 垂直的，纵向的", "reviewed": "pass"}
@@ -3368,16 +3429,19 @@
 {"word": "vivid", "example_en": "The vivid presentation captured everyone's attention during the meeting.", "example_zh": "生动的演示在会议中吸引了每个人的注意。", "gloss": "adj. 生动，逼真的，鲜明的", "reviewed": "pass"}
 {"word": "vocabulary", "example_en": "We need to expand our vocabulary for technical terms in AI.", "example_zh": "我们需要扩展AI技术术语的词汇。", "gloss": "n. 词汇，词汇表", "reviewed": "pass"}
 {"word": "voice", "example_en": "The voice of our users shapes our product development strategy.", "example_zh": "用户的声音塑造了我们的产品开发策略。", "gloss": "n. 说话声；语态", "reviewed": "pass"}
+{"word": "volcano", "example_en": "Our AI model predicts the eruption of a volcano in real-time.", "example_zh": "我们的人工智能模型实时预测火山的喷发。", "gloss": "n. 火山", "reviewed": "pass"}
 {"word": "volleyball", "example_en": "Team-building activities can include volleyball matches outdoors.", "example_zh": "团队建设活动可以包括户外排球比赛。", "gloss": "n. 排球", "reviewed": "pass"}
 {"word": "voluntary", "example_en": "Participating in code reviews is a voluntary activity for developers.", "example_zh": "参与代码审查对开发人员来说是一项自愿活动。", "gloss": "adj. 自愿的，主动的", "reviewed": "pass"}
 {"word": "volunteer", "example_en": "Many employees volunteer for community service projects together.", "example_zh": "许多员工一起自愿参加社区服务项目。", "gloss": "n. & v. 义工，自愿者，无偿做", "reviewed": "pass"}
 {"word": "vote", "example_en": "We will vote on the new project proposal next week.", "example_zh": "我们将在下周对新项目提案进行投票。", "gloss": "vi. 选举，投票", "reviewed": "pass"}
 {"word": "voyage", "example_en": "Our project manager described the software development voyage ahead.", "example_zh": "我们的项目经理描述了即将到来的软件开发之旅。", "gloss": "n. 航行，旅行", "reviewed": "pass"}
+{"word": "wag", "example_en": "The engineer watched the robot's arm wag during testing phases.", "example_zh": "工程师在测试阶段观察机器人的手臂摇动。", "gloss": "v. 摇动；摆动", "reviewed": "pass"}
 {"word": "wage", "example_en": "The company decided to increase the wage for junior developers.", "example_zh": "公司决定提高初级开发人员的工资。", "gloss": "n. 工资，工钱，报酬", "reviewed": "pass"}
 {"word": "waist", "example_en": "The ergonomic chairs support the natural curve of the waist.", "example_zh": "符合人体工程学的椅子支持腰部的自然曲线。", "gloss": "n. 腰，腰部，腰围", "reviewed": "pass"}
 {"word": "wait", "example_en": "Please wait for the system update to complete before proceeding.", "example_zh": "请在系统更新完成后再继续。", "gloss": "vi. 等，等候", "reviewed": "pass"}
 {"word": "waiter", "example_en": "The waiter brought us lunch while we discussed the project.", "example_zh": "服务员在我们讨论项目时给我们送来了午餐。", "gloss": "n. （餐厅）男服务员", "reviewed": "pass"}
 {"word": "waiting", "example_en": "The waiting area is equipped with charging stations for devices.", "example_zh": "候诊室配备了设备的充电站。", "gloss": "n. 候诊室，候车室", "reviewed": "pass"}
+{"word": "waitress", "example_en": "The waitress brought our team coffee during the meeting.", "example_zh": "女服务员在会议期间给我们团队送来了咖啡。", "gloss": "n. 女服务员", "reviewed": "pass"}
 {"word": "wake", "example_en": "I need to wake up early for the product launch tomorrow.", "example_zh": "我需要早起参加明天的产品发布会。", "gloss": "v. 醒来，叫醒", "reviewed": "pass"}
 {"word": "walk", "example_en": "Let's walk through the code together to find bugs.", "example_zh": "让我们一起走过代码以查找错误。", "gloss": "n. & v. 步行；散步", "reviewed": "pass"}
 {"word": "wall", "example_en": "We have a wall filled with project deadlines and goals.", "example_zh": "我们有一面墙上贴满了项目截止日期和目标。", "gloss": "n. 墙", "reviewed": "pass"}
@@ -3395,6 +3459,7 @@
 {"word": "waste", "example_en": "Minimizing waste is crucial in software development.", "example_zh": "在软件开发中，减少浪费是至关重要的。", "gloss": "n. & vt. 浪费", "reviewed": "pass"}
 {"word": "watch", "example_en": "We must watch for any anomalies in system performance.", "example_zh": "我们必须注意系统性能中的任何异常。", "gloss": "vt. 观看，注视；当心，注意 n. 手表，表", "reviewed": "pass"}
 {"word": "water", "example_en": "Make sure to water the data center plants daily.", "example_zh": "确保每天给数据中心的植物浇水。", "gloss": "n. 水 v. 浇水", "reviewed": "pass"}
+{"word": "watermelon", "example_en": "We celebrated the project's success with slices of watermelon.", "example_zh": "我们用西瓜片庆祝项目的成功。", "gloss": "n. 西瓜", "reviewed": "pass"}
 {"word": "wave", "example_en": "Let's wave goodbye to outdated software practices.", "example_zh": "让我们告别过时的软件开发实践。", "gloss": "n. （热、光、声等的）波，波浪 v. 挥手，挥动，波动", "reviewed": "pass"}
 {"word": "way", "example_en": "Finding the best way to optimize code is essential.", "example_zh": "寻找优化代码的最佳方法是至关重要的。", "gloss": "n. 路，路线；方式，手段", "reviewed": "pass"}
 {"word": "we", "example_en": "We focus on innovative solutions for our clients.", "example_zh": "我们专注于为客户提供创新解决方案。", "gloss": "pron. 我们", "reviewed": "pass"}
@@ -3430,6 +3495,7 @@
 {"word": "what", "example_en": "What tools are necessary for the cloud migration project?", "example_zh": "云迁移项目需要什么工具？", "gloss": "pron. 什么，怎么样 adj. 多么，何等；什么", "reviewed": "pass"}
 {"word": "whatever", "example_en": "Whatever technology we choose, it must be scalable.", "example_zh": "无论我们选择什么技术，它都必须可扩展。", "gloss": "conj. & pron. 无论什么，不管什么", "reviewed": "pass"}
 {"word": "wheat", "example_en": "Our app helps farmers optimize wheat production using data.", "example_zh": "我们的应用帮助农民利用数据优化小麦生产。", "gloss": "n. 小麦", "reviewed": "pass"}
+{"word": "wheel", "example_en": "The new server rack has a wheel for easy mobility.", "example_zh": "新的服务器机架有一个轮子，方便移动。", "gloss": "n. 轮，机轮", "reviewed": "pass"}
 {"word": "when", "example_en": "When will the new version of the software be released?", "example_zh": "新版本的软件什么时候发布？", "gloss": "conj. 当…的时候 adv. 什么时候，何时", "reviewed": "pass"}
 {"word": "whenever", "example_en": "Whenever we deploy changes, we monitor performance closely.", "example_zh": "每当我们部署更改时，我们会密切监测性能。", "gloss": "conj. 每当，无论何时", "reviewed": "pass"}
 {"word": "where", "example_en": "Where should we store the backup data securely?", "example_zh": "我们应该把备份数据安全地存储在哪里？", "gloss": "adv. 在哪里；往哪里", "reviewed": "pass"}
@@ -3472,6 +3538,7 @@
 {"word": "within", "example_en": "The data must be processed within 24 hours for accuracy.", "example_zh": "数据必须在24小时内处理，以确保准确性。", "gloss": "prep. 在……里面", "reviewed": "pass"}
 {"word": "without", "example_en": "The project cannot succeed without proper planning.", "example_zh": "没有适当的规划，项目无法成功。", "gloss": "prep. 没有", "reviewed": "pass"}
 {"word": "witness", "example_en": "I can witness the improvements in our system's performance.", "example_zh": "我可以见证我们系统性能的改进。", "gloss": "v. & n. 目击者，见证人", "reviewed": "pass"}
+{"word": "wolf", "example_en": "In cybersecurity, we must be wary of the wolf in sheep's clothing.", "example_zh": "在网络安全中，我们必须警惕披着羊皮的狼。", "gloss": "n. 狼（复 wolves）", "reviewed": "pass"}
 {"word": "woman", "example_en": "The woman leading the tech team is an expert coder.", "example_zh": "领导技术团队的女性是一位专家程序员。", "gloss": "n. 妇女女人", "reviewed": "pass"}
 {"word": "wonder", "example_en": "I wonder how AI will change the future of work.", "example_zh": "我想知道人工智能将如何改变未来的工作。", "gloss": "v. 对…疑惑，感到惊奇，想知道 n. 惊讶，惊叹；奇迹", "reviewed": "pass"}
 {"word": "wonderful", "example_en": "The new software update brings wonderful user experience improvements.", "example_zh": "新的软件更新带来了美妙的用户体验改进。", "gloss": "adj. 美妙的，精彩的；了不起的；太好了", "reviewed": "pass"}
@@ -3492,6 +3559,7 @@
 {"word": "worthwhile", "example_en": "Attending the conference is a worthwhile experience.", "example_zh": "参加会议是一种值得的经历。", "gloss": "adj. 值得做的", "reviewed": "pass"}
 {"word": "worthy", "example_en": "His contributions to the project were truly worthy.", "example_zh": "他对项目的贡献是非常值得的。", "gloss": "adj. 值得的", "reviewed": "pass"}
 {"word": "would", "example_en": "I would recommend this tool for data analysis.", "example_zh": "我会推荐这个工具用于数据分析。", "gloss": "v. （will 的过去时）将会，打算，想要，过去常常", "reviewed": "pass"}
+{"word": "wound", "example_en": "The technician's mistake could wound the project's progress significantly.", "example_zh": "技术人员的错误可能会严重损害项目进展。", "gloss": "vt. 伤，伤害 n. 创伤，伤口", "reviewed": "pass"}
 {"word": "wrap", "example_en": "Please wrap the server in protective packaging.", "example_zh": "请将服务器包裹在保护包装中。", "gloss": "vt. 包，裹", "reviewed": "pass"}
 {"word": "wrinkle", "example_en": "A wrinkle in the code caused the application to crash.", "example_zh": "代码中的一个错误导致应用程序崩溃。", "gloss": "n. 皱纹", "reviewed": "pass"}
 {"word": "wrist", "example_en": "The developer wore a wrist brace while coding.", "example_zh": "开发者在编程时戴着护腕。", "gloss": "n. 手腕，腕关节", "reviewed": "pass"}
