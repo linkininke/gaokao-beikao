@@ -3187,3 +3187,294 @@
 {"word": "together", "gloss": "adv. 一起，共同", "example_en": "We need to work together to solve this issue.", "example_zh": "我们需要一起合作解决这个问题。", "reviewed": "pass", "model": "gpt-4o-mini"}
 {"word": "tiger", "gloss": "n. 老虎", "example_en": "The security team identified a 'tiger' attack pattern.", "example_zh": "安全团队识别出一种'老虎'攻击模式。", "reviewed": "pass", "model": "gpt-4o-mini"}
 {"word": "tissue", "gloss": "n. （人，动植物的）组织，纸巾", "example_en": "The software can analyze tissue samples for research.", "example_zh": "该软件可以分析组织样本用于研究。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "toilet", "gloss": "n. 厕所", "example_en": "The new office has a clean toilet nearby.", "example_zh": "新办公室旁边有一个干净的厕所。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tolerate", "gloss": "v. 容许，允许，忍受", "example_en": "We must tolerate diverse opinions in tech discussions.", "example_zh": "我们必须容许在技术讨论中存在不同的观点。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tomato", "gloss": "n. 西红柿，番茄", "example_en": "Our cafeteria serves a salad with fresh tomato slices.", "example_zh": "我们的自助餐厅提供配有新鲜西红柿片的沙拉。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tomorrow", "gloss": "adv. & n. 明天", "example_en": "The team will present the report tomorrow afternoon.", "example_zh": "团队将在明天下午展示报告。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "ton", "gloss": "n. （重量单位）吨", "example_en": "Our server can handle over a ton of data daily.", "example_zh": "我们的服务器每天可以处理超过一吨的数据。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tone", "gloss": "n. 声音；音调", "example_en": "The tone of the presentation was very professional.", "example_zh": "演示的语气非常专业。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tonight", "gloss": "adv. & n. 今晚，今夜", "example_en": "We will have a meeting tonight to finalize the project.", "example_zh": "我们今晚将开会以最终确定项目。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "too", "gloss": "adv. 也，还，又，太，过分，很，非常", "example_en": "The deadline is too tight for any major changes.", "example_zh": "截止日期对任何重大变更来说都太紧迫了。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tool", "gloss": "n. 工具，器具", "example_en": "This tool helps developers automate testing processes.", "example_zh": "这个工具帮助开发人员自动化测试过程。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "toothache", "gloss": "n. 牙痛", "example_en": "He couldn't focus on coding due to his toothache.", "example_zh": "由于牙痛，他无法专注于编码。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "top", "gloss": "n. 顶部，（物体的）上面", "example_en": "Our cloud service reached the top of the market.", "example_zh": "我们的云服务达到了市场的顶端。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "topic", "gloss": "n. 题目，话题", "example_en": "The main topic of discussion was cybersecurity strategies.", "example_zh": "讨论的主要话题是网络安全策略。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tortoise", "gloss": "n. 乌龟", "example_en": "We use a tortoise diagram for our project timeline.", "example_zh": "我们在项目时间线上使用了乌龟图。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "total", "gloss": "adj. 总数的；总括的；完全的，全然的 n. 合计，总计 v. 合计为", "example_en": "The total cost of the project exceeded our budget.", "example_zh": "项目的总成本超出了我们的预算。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "totally", "gloss": "adv. 完全地，整个地", "example_en": "The system is totally integrated with our existing tools.", "example_zh": "该系统与我们现有的工具完全整合。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "touch", "gloss": "vt. 触摸，接触", "example_en": "You can touch the screen to access the menu.", "example_zh": "你可以触摸屏幕以访问菜单。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tough", "gloss": "adj. 坚硬的；结实的；棘手的，难解的", "example_en": "Implementing new security protocols can be tough.", "example_zh": "实施新的安全协议可能很棘手。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tomb", "gloss": "n. 坟墓", "example_en": "The server room felt like a digital tomb today.", "example_zh": "今天的服务器房间感觉像一个数字坟墓。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tongue", "gloss": "n. 舌，舌头", "example_en": "The programming language's tongue influences its syntax and style.", "example_zh": "编程语言的表达方式影响其语法和风格。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tour", "gloss": "n. 参观，观光，旅行", "example_en": "We organized a tour of the data center.", "example_zh": "我们组织了一次数据中心的参观。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tourist", "gloss": "n. 旅行者，观光者", "example_en": "A tourist visited our office to learn about AI.", "example_zh": "一位游客参观了我们的办公室，了解人工智能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "toward", "gloss": "prep. 向，朝，对于", "example_en": "We are moving toward more efficient cloud solutions.", "example_zh": "我们正朝着更高效的云解决方案迈进。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "towel", "gloss": "n. 毛巾", "example_en": "Please use a towel to clean the workstation.", "example_zh": "请用毛巾清洁工作站。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tower", "gloss": "n. 塔", "example_en": "The server tower is located in the main room.", "example_zh": "服务器塔位于主房间内。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "town", "gloss": "n. 城镇，城", "example_en": "Our startup is based in a small tech town.", "example_zh": "我们的初创公司位于一个小型科技城镇。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "toy", "gloss": "n. 玩具，玩物", "example_en": "The robotic toy demonstrated our AI capabilities.", "example_zh": "这个机器人玩具展示了我们的人工智能能力。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "track", "gloss": "n. 轨道；田径", "example_en": "We need to track user data for better insights.", "example_zh": "我们需要追踪用户数据以获得更好的见解。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trade", "gloss": "n. 贸易 vt. 用…进行交换", "example_en": "We will trade insights with other AI companies.", "example_zh": "我们将与其他人工智能公司交换见解。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tradition", "gloss": "n. 传统，风俗", "example_en": "Innovation is a key tradition in our company culture.", "example_zh": "创新是我们公司文化中的一个重要传统。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "traditional", "gloss": "adj. 传统的，风俗的", "example_en": "We blend traditional methods with modern technology.", "example_zh": "我们将传统方法与现代技术相结合。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "traffic", "gloss": "n. 交通，来往车辆", "example_en": "The traffic data helps improve our logistics systems.", "example_zh": "交通数据有助于改善我们的物流系统。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trail", "gloss": "n. 痕迹；踪迹；足迹", "example_en": "The data trail reveals user behavior patterns.", "example_zh": "数据痕迹揭示了用户行为模式。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "train", "gloss": "n. 火车 v. 培训，训练", "example_en": "We need to train the team on new software.", "example_zh": "我们需要对团队进行新软件的培训。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trainer", "gloss": "n. 训练人；教练", "example_en": "Our trainer specializes in AI and machine learning.", "example_zh": "我们的教练专注于人工智能和机器学习。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "training", "gloss": "n. 培训", "example_en": "Continuous training is essential for our developers.", "example_zh": "持续培训对我们的开发人员至关重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "transform", "gloss": "v. 使改变形态，使改观", "example_en": "We aim to transform data into actionable insights.", "example_zh": "我们的目标是将数据转化为可行的见解。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "translate", "gloss": "vt. 翻译", "example_en": "We will translate the documentation into Chinese.", "example_zh": "我们将把文档翻译成中文。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tourism", "gloss": "n. 旅游业；观光", "example_en": "The tourism industry is adopting AI for bookings.", "example_zh": "旅游业正在采用人工智能进行预订。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tractor", "gloss": "n. 拖拉机", "example_en": "Our software optimizes tractor routes for farmers' efficiency.", "example_zh": "我们的软件优化农民拖拉机的行驶路线以提高效率。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "translation", "gloss": "n. 翻译；译文", "example_en": "The translation of the document was completed yesterday.", "example_zh": "这份文件的翻译昨天完成了。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "translator", "gloss": "n. 翻译家，译者", "example_en": "Our new translator helped localize the software efficiently.", "example_zh": "我们新的翻译者高效地帮助本地化软件。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "transparent", "gloss": "adj. 透明的，清澈的", "example_en": "The transparent data visualization made insights clearer.", "example_zh": "透明的数据可视化使见解更加清晰。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "transport", "gloss": "n. & vt. 运输", "example_en": "We need to transport the server securely to the data center.", "example_zh": "我们需要安全地运输服务器到数据中心。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "transportation", "gloss": "n. 运输；输送；运输工具", "example_en": "Efficient transportation of data is crucial for our services.", "example_zh": "数据的有效运输对我们的服务至关重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trap", "gloss": "n. 陷阱 vt. 使陷入困境", "example_en": "The outdated software can trap users in a security vulnerability.", "example_zh": "过时的软件可能会让用户陷入安全漏洞。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "traveler", "gloss": "n. 旅行者", "example_en": "The seasoned traveler shared tips on tech conventions.", "example_zh": "这位经验丰富的旅行者分享了关于技术大会的建议。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "treasure", "gloss": "n. 金银财宝，财富", "example_en": "Data is the treasure of modern technology companies.", "example_zh": "数据是现代科技公司的财富。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "treat", "gloss": "vt. 对待，看待", "example_en": "We treat our clients' data with the utmost care.", "example_zh": "我们对客户的数据给予最高的重视。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "treatment", "gloss": "n. 治疗，疗法", "example_en": "The treatment of user feedback is essential for improvement.", "example_zh": "处理用户反馈对改进至关重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tree", "gloss": "n. 树", "example_en": "Our code repository is organized like a tree structure.", "example_zh": "我们的代码库像树结构一样组织。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tremendous", "gloss": "adj. 巨大的，极大的", "example_en": "There is tremendous growth in AI-related job opportunities.", "example_zh": "与人工智能相关的工作机会有巨大的增长。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trend", "gloss": "n. 趋势，倾向，动态", "example_en": "The trend of remote work is reshaping our industry.", "example_zh": "远程工作的趋势正在重塑我们的行业。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trial", "gloss": "n. 审判；试验；试用", "example_en": "We are running a trial for the new software features.", "example_zh": "我们正在进行新软件功能的试用。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "triangle", "gloss": "n. & adj. 三角形；三角形的", "example_en": "The project team is structured in a triangle format.", "example_zh": "项目团队采用三角形结构。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trick", "gloss": "n. 诡计，把戏", "example_en": "Use this trick to optimize your code performance.", "example_zh": "使用这个技巧来优化你的代码性能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trip", "gloss": "n. 旅行，旅程", "example_en": "The business trip to the tech summit was productive.", "example_zh": "去技术峰会的商务旅行很有成效。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "travel", "gloss": "n. & vi. 旅行", "example_en": "Our team will travel to the conference next week.", "example_zh": "我们的团队下周将前往会议。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tremble", "gloss": "v. 颤抖", "example_en": "I could see my hands tremble during the presentation.", "example_zh": "我能看到我在演示期间手在颤抖。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "troop", "gloss": "n. 部队 vi. 成群结队地走", "example_en": "The software engineers will troop into the meeting room.", "example_zh": "软件工程师们将成群结队走进会议室。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trouble", "gloss": "vt. 使苦恼，使忧虑，使麻烦 n. 问题，疾病，烦恼，麻烦", "example_en": "We encountered trouble when deploying the new software.", "example_zh": "在部署新软件时，我们遇到了麻烦。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "troublesome", "gloss": "adj. 令人烦恼的，讨厌的", "example_en": "That troublesome bug caused delays in our release schedule.", "example_zh": "那个麻烦的错误导致我们的发布进度延迟。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trousers", "gloss": "n. 裤子，长裤", "example_en": "He wore formal trousers for the client presentation today.", "example_zh": "他今天为客户演示穿了正式的长裤。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "truck", "gloss": "n. 卡车，运货车；车皮 v. 装车；用货车运", "example_en": "The truck delivered the servers to our data center.", "example_zh": "卡车把服务器送到了我们的数据中心。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "true", "gloss": "adj. 真的，真实的；忠诚的", "example_en": "It is true that cloud computing enhances scalability.", "example_zh": "云计算确实增强了可扩展性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "truly", "gloss": "adv. 真正地，真实地", "example_en": "We are truly committed to improving software security.", "example_zh": "我们真正致力于提高软件安全性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trunk", "gloss": "n. 树干；大箱子", "example_en": "The trunk of the tree fell during the storm, blocking access.", "example_zh": "树干在风暴中倒下，阻碍了通道。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "trust", "gloss": "vt. 相信，信任，信赖", "example_en": "We must trust our team to deliver high-quality code.", "example_zh": "我们必须信任我们的团队提供高质量的代码。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "truth", "gloss": "n. 真理，事实，真相，实际", "example_en": "The truth about the system's vulnerabilities is concerning.", "example_zh": "关于系统漏洞的真相令人担忧。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "try", "gloss": "v. 试，试图，努力", "example_en": "I will try to resolve the issue by this afternoon.", "example_zh": "我会试图在今天下午之前解决这个问题。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tube", "gloss": "n. 管，管状物", "example_en": "The data was transferred through a secure tube connection.", "example_zh": "数据通过安全的管道连接传输。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tune", "gloss": "n. 曲调，曲子", "example_en": "Let's tune the model parameters for better performance.", "example_zh": "让我们调整模型参数以获得更好的性能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tunnel", "gloss": "n. 隧道，地道", "example_en": "The network tunnel allows secure remote access.", "example_zh": "网络隧道允许安全的远程访问。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "turkey", "gloss": "n. 火鸡", "example_en": "The company hosted a turkey lunch for the staff.", "example_zh": "公司为员工举办了一场火鸡午餐。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "turn", "gloss": "v. 旋转，翻转，转变，转弯 n. 轮流，（轮流的）顺序", "example_en": "You need to turn the server off before maintenance.", "example_zh": "在维护之前，你需要关闭服务器。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "turning", "gloss": "n. 拐弯处，拐角处", "example_en": "The turning point in our project was adopting Agile.", "example_zh": "我们项目的拐弯处是采纳敏捷方法。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tutor", "gloss": "n. 家庭教师，私人教师，导师", "example_en": "He acts as a tutor for new developers in the team.", "example_zh": "他在团队中担任新开发者的导师。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "TV", "gloss": "n. 电视机", "example_en": "The TV display showed the latest software updates.", "example_zh": "电视显示了最新的软件更新。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "twice", "gloss": "adv. 两次；两倍", "example_en": "We tested the application twice before the release.", "example_zh": "在发布之前，我们测试了该应用程序两次。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "twin", "gloss": "n. 双胞胎之一", "example_en": "The twin systems ensure redundancy in our infrastructure.", "example_zh": "双重系统确保我们基础设施的冗余。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "twist", "gloss": "v. & n. 使弯曲，转动", "example_en": "Make sure to twist the cable carefully while installing.", "example_zh": "安装时请小心地扭转电缆。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "type", "gloss": "n. 类型，种类 vt. 打字", "example_en": "The software allows you to type commands quickly and efficiently.", "example_zh": "该软件让你能够快速高效地输入命令。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "typewriter", "gloss": "n. 打字机", "example_en": "Our office has an old typewriter that still works well.", "example_zh": "我们的办公室有一台仍然能正常工作的旧打字机。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "typhoon", "gloss": "n. 台风", "example_en": "The team prepared for disruptions caused by the approaching typhoon.", "example_zh": "团队为即将来临的台风造成的干扰做好了准备。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "typical", "gloss": "adj. 典型的，有代表性的，特有的", "example_en": "A typical day involves coding, meetings, and testing.", "example_zh": "典型的一天包括编码、会议和测试。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "typist", "gloss": "n. 打字员", "example_en": "The typist quickly transcribed the meeting notes for everyone.", "example_zh": "打字员迅速将会议记录转录给大家。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "tyre", "gloss": "n. 轮胎", "example_en": "The delivery truck needs a new tyre before its next route.", "example_zh": "送货卡车在下一个行程前需要更换轮胎。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "ugly", "gloss": "adj. 丑陋的；难看的", "example_en": "The error messages were so ugly that they confused users.", "example_zh": "错误消息如此难看，以至于让用户感到困惑。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "umbrella", "gloss": "n. 雨伞", "example_en": "He brought an umbrella to protect his laptop from rain.", "example_zh": "他带了一把雨伞来保护他的笔记本电脑免受雨淋。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unable", "gloss": "adj. 不能的，不能胜任的", "example_en": "The system was unable to process the request due to overload.", "example_zh": "由于过载，系统无法处理该请求。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unbearable", "gloss": "adj. 难耐的，无法接受的", "example_en": "The noise from the servers became unbearable during maintenance.", "example_zh": "在维护期间，服务器的噪音变得难以忍受。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unbelievable", "gloss": "adj. 难以置信的", "example_en": "The speed of the new AI model is simply unbelievable.", "example_zh": "新AI模型的速度简直难以置信。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "uncertain", "gloss": "adj. 不确定的", "example_en": "We are uncertain about the project's timeline due to delays.", "example_zh": "由于延误，我们对项目的时间表感到不确定。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "uncomfortable", "gloss": "adj. 令人不舒服的", "example_en": "The chair in the meeting room is quite uncomfortable for long sessions.", "example_zh": "会议室里的椅子在长时间会议中非常不舒服。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unconditional", "gloss": "adj. 无条件，绝对的", "example_en": "The new policy provides unconditional support for remote workers.", "example_zh": "新政策为远程工作者提供无条件的支持。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "under", "gloss": "adv. & prep. 在…下面，向…下面", "example_en": "The server is located under the main office building for security.", "example_zh": "服务器位于主办公楼下，以确保安全。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "underground", "gloss": "adj. 地下的 n. 地铁", "example_en": "The underground data center is designed to withstand disasters.", "example_zh": "地下数据中心旨在抵御灾害。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "underline", "gloss": "v. 在…下划线", "example_en": "We need to underline the key points in the report for clarity.", "example_zh": "我们需要在报告中给关键点下划线以提高清晰度。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unconscious", "gloss": "adj. 昏迷，不省人事的", "example_en": "The system became unconscious during the heavy load test.", "example_zh": "系统在重载测试期间变得不响应。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "underneath", "gloss": "prep. 在……下面，在……底下", "example_en": "The data is stored underneath the cloud infrastructure.", "example_zh": "数据存储在云基础设施的底下。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "understand", "gloss": "v. 懂得；明白；理解", "example_en": "I need to understand the requirements for this project.", "example_zh": "我需要理解这个项目的需求。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "understanding", "gloss": "n. 领会；理解", "example_en": "Her understanding of AI algorithms is impressive.", "example_zh": "她对人工智能算法的理解令人印象深刻。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "undertake", "gloss": "v. 承担，从事，负责", "example_en": "We will undertake a security audit next week.", "example_zh": "我们将在下周进行安全审计。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "undivided", "gloss": "adj. 没分开的；专一的；专心的", "example_en": "Please give your undivided attention during the presentation.", "example_zh": "请在演示期间给予全神贯注的注意。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "undo", "gloss": "v. 解开，松开（过去式 undid，过去分词 undone）", "example_en": "You can undo the last change in the code editor.", "example_zh": "您可以在代码编辑器中撤销最后一次更改。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unemployed", "gloss": "adj. 失业的，无工作的", "example_en": "Many unemployed engineers are seeking new opportunities.", "example_zh": "许多失业的工程师正在寻找新机会。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unemployment", "gloss": "n. 失业，失业状态", "example_en": "The rise in unemployment affects the tech industry significantly.", "example_zh": "失业率的上升对科技行业造成了显著影响。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unfair", "gloss": "adj. 不公平的，不公正的", "example_en": "It is unfair to blame the developers for the bugs.", "example_zh": "将错误归咎于开发者是不公正的。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unfold", "gloss": "vt. 展开，打开", "example_en": "The project details will unfold during the next meeting.", "example_zh": "项目细节将在下次会议上展开。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unfortunate", "gloss": "adj. 不幸的", "example_en": "It is unfortunate that the server crashed during the demo.", "example_zh": "服务器在演示期间崩溃是一个不幸的事件。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unfortunately", "gloss": "adv. 不幸地", "example_en": "Unfortunately, the deployment was delayed due to issues.", "example_zh": "不幸的是，由于问题，部署被延迟了。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "uniform", "gloss": "n. 制服", "example_en": "The company requires a uniform for all customer support staff.", "example_zh": "公司要求所有客户支持人员穿着制服。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "union", "gloss": "n. 联合，联盟；工会", "example_en": "The tech workers' union is negotiating better wages.", "example_zh": "技术工人的工会正在谈判更好的工资。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unique", "gloss": "adj. 惟一的，独一无二的", "example_en": "Our software solution offers a unique approach to data analysis.", "example_zh": "我们的软件解决方案提供了独特的数据分析方法。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unit", "gloss": "n. 单元，单位", "example_en": "Each development unit operates independently within the team.", "example_zh": "每个开发单元在团队中独立运作。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unite", "gloss": "v. 联合，团结", "example_en": "We need to unite our efforts to meet the deadline.", "example_zh": "我们需要团结我们的努力以满足截止日期。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "universal", "gloss": "adj. 普遍的，全体的", "example_en": "The universal design principles apply to all applications.", "example_zh": "通用设计原则适用于所有应用程序。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "universe", "gloss": "n. 宇宙", "example_en": "The tech universe is constantly evolving with new innovations.", "example_zh": "科技宇宙正随着新创新不断发展。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "university", "gloss": "n. 大学", "example_en": "Many software engineers graduate from a top university.", "example_zh": "许多软件工程师毕业于一所顶尖大学。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unless", "gloss": "conj. 如果不，除非", "example_en": "We won't deploy the code unless it passes testing.", "example_zh": "我们不会部署代码，除非它通过测试。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unlike", "gloss": "prep. 不像，和…不同", "example_en": "Unlike other frameworks, this one supports real-time data processing.", "example_zh": "与其他框架不同，这个框架支持实时数据处理。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unrest", "gloss": "n. 不安；骚动", "example_en": "The team expressed unrest about the new project deadlines.", "example_zh": "团队对新的项目截止日期表示不安。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "until", "gloss": "prep. & conj. 直到…为止", "example_en": "We need to monitor the system until it stabilizes.", "example_zh": "我们需要监控系统，直到它稳定为止。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unusual", "gloss": "adj. 不平常的，异常的", "example_en": "It's unusual for the server to go down unexpectedly.", "example_zh": "服务器意外宕机是非常不平常的。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "unwilling", "gloss": "adj. 不愿意的，勉强的", "example_en": "The developer was unwilling to work overtime without compensation.", "example_zh": "该开发者不愿意在没有补偿的情况下加班。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "update", "gloss": "v. 更新，升级 n. 更新", "example_en": "We need to update the software to fix security vulnerabilities.", "example_zh": "我们需要更新软件以修复安全漏洞。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "upon", "gloss": "prep. 在……上面", "example_en": "Upon successful completion, the project will be deployed.", "example_zh": "项目成功完成后将被部署。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "upper", "gloss": "adj. 较高的，较上的", "example_en": "The upper layer of the application handles user interface requests.", "example_zh": "应用程序的上层处理用户界面的请求。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "upset", "gloss": "adj. 心烦的，苦恼的", "example_en": "The team was upset about the unexpected server downtime.", "example_zh": "团队对意外的服务器停机感到心烦。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "upstairs", "gloss": "adv. 在楼上，到楼上", "example_en": "The engineers are working upstairs in the conference room.", "example_zh": "工程师们在楼上的会议室工作。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "upward", "gloss": "adv. 向上；往上", "example_en": "The data trends show an upward movement in user engagement.", "example_zh": "数据趋势显示用户参与度呈上升趋势。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "urban", "gloss": "adj. 城市的，都市的", "example_en": "We are developing applications tailored for urban mobility solutions.", "example_zh": "我们正在开发适用于城市出行解决方案的应用程序。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "urge", "gloss": "v. 敦促，催促，力劝", "example_en": "I urge the team to prioritize user feedback in development.", "example_zh": "我敦促团队在开发中优先考虑用户反馈。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "urgent", "gloss": "adj. 紧急的，紧迫的", "example_en": "There is an urgent need to address the security issue immediately.", "example_zh": "迫切需要立即解决这个安全问题。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "use", "gloss": "n. & vt. 利用，使用，应用", "example_en": "The primary use of this tool is for data analysis.", "example_zh": "这个工具的主要用途是数据分析。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "used", "gloss": "adj. 用过的；旧的；二手的", "example_en": "We often work with used software libraries to save time.", "example_zh": "我们经常使用旧的软件库来节省时间。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "useful", "gloss": "adj. 有用的，有益的", "example_en": "This API is very useful for integrating with third-party services.", "example_zh": "这个API对于与第三方服务集成非常有用。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "useless", "gloss": "adj. 无用的", "example_en": "Without proper documentation, the code becomes nearly useless.", "example_zh": "没有适当的文档，代码几乎变得无用。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "up", "gloss": "adv. 向上；在上方；起来；在…以上 adj. 上面的，向上的，上行的 n. 上升；上坡；上行；繁荣 v. 举起；拿起；提高 prep. 向（高处）；向（在）……上（面）游", "example_en": "We need to scale up our cloud infrastructure quickly.", "example_zh": "我们需要迅速扩大我们的云基础设施。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "user", "gloss": "n. 使用者；用户", "example_en": "The user reported a bug in the software.", "example_zh": "用户在软件中报告了一个错误。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "usual", "gloss": "adj. 通常的，平常的", "example_en": "We conduct our tests in the usual environment settings.", "example_zh": "我们在通常的环境设置中进行测试。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vacant", "gloss": "adj. 空缺的，未被占用的", "example_en": "There is a vacant position for a data analyst.", "example_zh": "有一个空缺的数据分析师职位。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vague", "gloss": "adj. 含糊的，模糊的，不明确的", "example_en": "The requirements were too vague for the developers.", "example_zh": "要求对开发人员来说过于模糊。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vain", "gloss": "adj. 自负的，自视过高的，徒劳的，无效的", "example_en": "His vain attempts to fix the bug failed completely.", "example_zh": "他徒劳的尝试修复错误完全失败了。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "valid", "gloss": "adj. 有效的，合理的，有根据的", "example_en": "Please ensure the API key is valid before proceeding.", "example_zh": "请确保API密钥在继续之前是有效的。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "valley", "gloss": "n. 山谷，溪谷", "example_en": "The data center is located in a valley for cooling.", "example_zh": "数据中心位于一个山谷中以便降温。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "valuable", "gloss": "adj. 值钱的，贵重的", "example_en": "Your feedback is valuable for improving the product.", "example_zh": "您的反馈对改进产品非常有价值。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "value", "gloss": "n. 价值，益处", "example_en": "We need to assess the value of the new feature.", "example_zh": "我们需要评估新功能的价值。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "variety", "gloss": "n. 种种，种类", "example_en": "We support a variety of database management systems.", "example_zh": "我们支持各种数据库管理系统。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "various", "gloss": "adj. 各种各样的，不同的", "example_en": "The project involves various machine learning techniques.", "example_zh": "该项目涉及各种机器学习技术。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vary", "gloss": "v. 变化，不同；使多样化", "example_en": "The results may vary based on the input data.", "example_zh": "结果可能会根据输入数据而变化。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vast", "gloss": "adj. 巨大的，广阔的", "example_en": "The company has a vast amount of user data stored.", "example_zh": "公司存储了大量用户数据。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vehicle", "gloss": "n. 交通工具，车辆", "example_en": "The new software acts as a vehicle for automation.", "example_zh": "新软件作为自动化的工具。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "version", "gloss": "n. 变体，变种，改写本", "example_en": "Make sure to update to the latest version of the software.", "example_zh": "确保更新到软件的最新版本。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vertical", "gloss": "adj. 垂直的，纵向的", "example_en": "The application features a vertical navigation menu.", "example_zh": "该应用程序具有垂直导航菜单。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "very", "gloss": "adv. 很，非常", "example_en": "This update is very important for system security.", "example_zh": "此更新对系统安全非常重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vacation", "gloss": "n. 假期，休假", "example_en": "I plan to take a vacation after this project.", "example_zh": "这个项目结束后，我打算休假。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vase", "gloss": "n. （花）瓶；瓶饰", "example_en": "The office has a vase filled with fresh flowers.", "example_zh": "办公室里有一个装满鲜花的花瓶。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vest", "gloss": "n. 背心，内衣", "example_en": "I wore a vest under my lab coat today.", "example_zh": "今天我在实验室外套下面穿了背心。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "via", "gloss": "prep. 经过（某地），通过", "example_en": "We delivered the software updates via secure servers.", "example_zh": "我们通过安全服务器传送了软件更新。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vice", "gloss": "n. 罪行，不道德行为", "example_en": "The project faced criticism for its vice in data handling.", "example_zh": "该项目因数据处理中的不道德行为受到批评。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "victim", "gloss": "n. 受害者，牺牲品", "example_en": "The security breach affected thousands of victim accounts.", "example_zh": "这次安全漏洞影响了数千个受害者账户。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "victory", "gloss": "n. 胜利", "example_en": "Our team celebrated the victory after the successful launch.", "example_zh": "我们的团队在成功发布后庆祝了胜利。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "video", "gloss": "n. 录像，视频", "example_en": "I recorded a video tutorial for the new software feature.", "example_zh": "我录制了一个关于新软件功能的视频教程。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "view", "gloss": "n. 看法，见解；风景，景色", "example_en": "The developer's view on code efficiency is crucial.", "example_zh": "开发者对代码效率的看法非常重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "viewer", "gloss": "n. 观看者", "example_en": "The application allows each viewer to customize their dashboard.", "example_zh": "该应用程序允许每个观看者自定义他们的仪表板。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "village", "gloss": "n. 村庄，乡村", "example_en": "We are deploying our AI solution in a remote village.", "example_zh": "我们正在一个偏远的村庄部署我们的人工智能解决方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "villager", "gloss": "n. 村民", "example_en": "The villager shared their experience with using technology.", "example_zh": "村民分享了他们使用技术的经验。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vinegar", "gloss": "n. 醋", "example_en": "I used vinegar to clean the old computer parts.", "example_zh": "我用醋来清洁旧电脑部件。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "violence", "gloss": "n. 暴力行为", "example_en": "The report highlighted the violence against online privacy.", "example_zh": "报告强调了对在线隐私的侵犯。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "violent", "gloss": "adj. 暴力的", "example_en": "The software update addressed violent behavior in gaming.", "example_zh": "软件更新解决了游戏中的暴力行为。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "violin", "gloss": "n. 小提琴", "example_en": "She played the violin during the company talent show.", "example_zh": "她在公司才艺表演中演奏了小提琴。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "virtue", "gloss": "n. 美德，正直的品行，德行", "example_en": "Integrity is a key virtue in software development.", "example_zh": "诚信是软件开发中的一个关键美德。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "virus", "gloss": "n. 病毒", "example_en": "The IT team is working on a fix for the virus outbreak.", "example_zh": "IT团队正在处理病毒爆发的修复。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "visa", "gloss": "n. 签证，背签", "example_en": "He applied for a visa to attend the tech conference.", "example_zh": "他申请了签证以参加技术会议。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "visit", "gloss": "n. & vt. 参观，访问，拜访", "example_en": "I plan to visit the data center next week.", "example_zh": "我计划下周参观数据中心。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "visitor", "gloss": "n. 访问者，参观者", "example_en": "The visitor learned about our cloud solutions during the tour.", "example_zh": "访问者在参观期间了解了我们的云解决方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "visual", "gloss": "adj. 视力的，视觉的", "example_en": "The visual representation of data helps in analysis.", "example_zh": "数据的视觉表示有助于分析。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vital", "gloss": "adj. 必不可少的，对…极重要的", "example_en": "Data security is vital in software development today.", "example_zh": "数据安全在今天的软件开发中至关重要。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vivid", "gloss": "adj. 生动，逼真的，鲜明的", "example_en": "The vivid presentation captured everyone's attention during the meeting.", "example_zh": "生动的演示在会议中吸引了每个人的注意。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vocabulary", "gloss": "n. 词汇，词汇表", "example_en": "We need to expand our vocabulary for technical terms in AI.", "example_zh": "我们需要扩展AI技术术语的词汇。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "voice", "gloss": "n. 说话声；语态", "example_en": "The voice of our users shapes our product development strategy.", "example_zh": "用户的声音塑造了我们的产品开发策略。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "voluntary", "gloss": "adj. 自愿的，主动的", "example_en": "Participating in code reviews is a voluntary activity for developers.", "example_zh": "参与代码审查对开发人员来说是一项自愿活动。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "volunteer", "gloss": "n. & v. 义工，自愿者，无偿做", "example_en": "Many employees volunteer for community service projects together.", "example_zh": "许多员工一起自愿参加社区服务项目。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "vote", "gloss": "vi. 选举，投票", "example_en": "We will vote on the new project proposal next week.", "example_zh": "我们将在下周对新项目提案进行投票。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wage", "gloss": "n. 工资，工钱，报酬", "example_en": "The company decided to increase the wage for junior developers.", "example_zh": "公司决定提高初级开发人员的工资。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "waist", "gloss": "n. 腰，腰部，腰围", "example_en": "The ergonomic chairs support the natural curve of the waist.", "example_zh": "符合人体工程学的椅子支持腰部的自然曲线。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wait", "gloss": "vi. 等，等候", "example_en": "Please wait for the system update to complete before proceeding.", "example_zh": "请在系统更新完成后再继续。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "waiting", "gloss": "n. 候诊室，候车室", "example_en": "The waiting area is equipped with charging stations for devices.", "example_zh": "候诊室配备了设备的充电站。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wake", "gloss": "v. 醒来，叫醒", "example_en": "I need to wake up early for the product launch tomorrow.", "example_zh": "我需要早起参加明天的产品发布会。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "walk", "gloss": "n. & v. 步行；散步", "example_en": "Let's walk through the code together to find bugs.", "example_zh": "让我们一起走过代码以查找错误。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wall", "gloss": "n. 墙", "example_en": "We have a wall filled with project deadlines and goals.", "example_zh": "我们有一面墙上贴满了项目截止日期和目标。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "volleyball", "gloss": "n. 排球", "example_en": "Team-building activities can include volleyball matches outdoors.", "example_zh": "团队建设活动可以包括户外排球比赛。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "waiter", "gloss": "n. （餐厅）男服务员", "example_en": "The waiter brought us lunch while we discussed the project.", "example_zh": "服务员在我们讨论项目时给我们送来了午餐。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "voyage", "gloss": "n. 航行，旅行", "example_en": "Our project manager described the software development voyage ahead.", "example_zh": "我们的项目经理描述了即将到来的软件开发之旅。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wallet", "gloss": "n. （放钱，证件等的）皮夹", "example_en": "I keep my API keys in a secure wallet.", "example_zh": "我把我的API密钥保存在一个安全的钱包里。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wander", "gloss": "vi. 漫游，游荡，漫步，流浪", "example_en": "Engineers often wander through codebases for solutions.", "example_zh": "工程师们经常在代码库中游荡寻找解决方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "want", "gloss": "vt. 想，想要，需要，必要", "example_en": "Developers want efficient tools for their workflows.", "example_zh": "开发者需要高效的工具来支持他们的工作流程。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "war", "gloss": "n. 战争", "example_en": "Cybersecurity experts prepare for the war against hackers.", "example_zh": "网络安全专家为对抗黑客的战争做好准备。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "ward", "gloss": "n. 保卫，看护，病房，收容所", "example_en": "The IT team acts as a ward against data breaches.", "example_zh": "IT团队充当防止数据泄露的保护者。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "warehouse", "gloss": "n. 仓库，货栈", "example_en": "Our data warehouse stores vast amounts of information.", "example_zh": "我们的数据仓库存储着大量的信息。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "warm", "gloss": "adj. 暖和的，温暖的；热情的", "example_en": "A warm environment fosters creativity among developers.", "example_zh": "一个温馨的环境能够激发开发者的创造力。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "warmth", "gloss": "n. 暖和，温暖", "example_en": "The team's warmth creates a supportive workspace.", "example_zh": "团队的温暖营造了一个支持性的工作空间。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "warn", "gloss": "vt. 警告，预先通知", "example_en": "We need to warn users about potential security risks.", "example_zh": "我们需要警告用户潜在的安全风险。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "washroom", "gloss": "n. 盥洗室", "example_en": "The washroom is located near the main development area.", "example_zh": "盥洗室位于主要开发区域附近。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "waste", "gloss": "n. & vt. 浪费", "example_en": "Minimizing waste is crucial in software development.", "example_zh": "在软件开发中，减少浪费是至关重要的。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "watch", "gloss": "vt. 观看，注视；当心，注意 n. 手表，表", "example_en": "We must watch for any anomalies in system performance.", "example_zh": "我们必须注意系统性能中的任何异常。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wave", "gloss": "n. （热、光、声等的）波，波浪 v. 挥手，挥动，波动", "example_en": "Let's wave goodbye to outdated software practices.", "example_zh": "让我们告别过时的软件开发实践。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "way", "gloss": "n. 路，路线；方式，手段", "example_en": "Finding the best way to optimize code is essential.", "example_zh": "寻找优化代码的最佳方法是至关重要的。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "we", "gloss": "pron. 我们", "example_en": "We focus on innovative solutions for our clients.", "example_zh": "我们专注于为客户提供创新解决方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weak", "gloss": "adj. 差的，弱的，淡的", "example_en": "The project's weak points were addressed in the meeting.", "example_zh": "项目的弱点在会议中得到了讨论。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weakness", "gloss": "n. 软弱；弱点，缺点", "example_en": "Identifying our team's weakness helps in growth.", "example_zh": "识别我们团队的弱点有助于成长。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wash", "gloss": "n. 洗（涤）冲洗，洗剂，泼溅，洗的衣服 v. 洗（涤），冲洗，流过，弄湿", "example_en": "We need to wash the server racks regularly.", "example_zh": "我们需要定期清洗服务器机架。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "water", "gloss": "n. 水 v. 浇水", "example_en": "Make sure to water the data center plants daily.", "example_zh": "确保每天给数据中心的植物浇水。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wealth", "gloss": "n. 财产，财富", "example_en": "The company's wealth is measured in software assets.", "example_zh": "公司的财富通过软件资产来衡量。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wealthy", "gloss": "adj. 富的", "example_en": "Our wealthy clients expect top-notch IT solutions.", "example_zh": "我们的富裕客户期待一流的IT解决方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weapon", "gloss": "n. 武器，兵器", "example_en": "Cybersecurity is our primary weapon against data breaches.", "example_zh": "网络安全是我们抵御数据泄露的主要武器。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wear", "gloss": "v. 穿，戴", "example_en": "Developers often wear headphones to focus on coding.", "example_zh": "开发人员经常戴上耳机以专注于编码。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weather", "gloss": "n. 天气", "example_en": "The weather affects server performance in data centers.", "example_zh": "天气会影响数据中心的服务器性能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weatherman", "gloss": "n. 气象员，预报天气的人", "example_en": "The weatherman predicted a storm affecting cloud services.", "example_zh": "气象员预测了一场影响云服务的风暴。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "web", "gloss": "n. 网，网状物", "example_en": "The web of connections between servers is complex.", "example_zh": "服务器之间的网络连接十分复杂。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "website", "gloss": "n. 网站", "example_en": "The new website launched successfully last week.", "example_zh": "新网站上周成功上线。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "Wednesday", "gloss": "n. 星期三", "example_en": "We have a team meeting every Wednesday afternoon.", "example_zh": "我们每周三下午都有团队会议。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weed", "gloss": "n. 杂草，野草", "example_en": "We need to weed out inefficient processes in our workflow.", "example_zh": "我们需要清除工作流程中低效的过程。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "week", "gloss": "n. 星期，周", "example_en": "This week, we are focusing on performance improvements.", "example_zh": "本周，我们专注于性能改进。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weekend", "gloss": "n. 周末", "example_en": "I will review the project over the weekend.", "example_zh": "我将在周末审查这个项目。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weekly", "gloss": "adj. 每周的", "example_en": "The team holds weekly stand-up meetings to discuss progress.", "example_zh": "团队每周举行站立会议以讨论进展。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weigh", "gloss": "vt. 称…的重量，重（若干）", "example_en": "We need to weigh the pros and cons of this technology.", "example_zh": "我们需要权衡这种技术的利弊。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weight", "gloss": "n. 重，重量", "example_en": "The weight of the data can impact processing speed.", "example_zh": "数据的重量会影响处理速度。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weird", "gloss": "adj. 神秘的；奇特的；不可思议的", "example_en": "It’s weird how quickly the system crashed unexpectedly.", "example_zh": "系统意外崩溃的速度真是奇怪。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "welcome", "gloss": "int. & n. & v. 欢迎 adj. 受欢迎的", "example_en": "The new employee received a warm welcome from the team.", "example_zh": "新员工受到了团队的热烈欢迎。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wedding", "gloss": "n. 婚礼，结婚", "example_en": "Our team celebrated a colleague's wedding last weekend.", "example_zh": "我们团队上周末庆祝了一位同事的婚礼。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weekday", "gloss": "n. 平日", "example_en": "The meeting is scheduled for a weekday afternoon next week.", "example_zh": "会议定于下周的一个平日下午举行。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "weep", "gloss": "v. 哭泣，流泪", "example_en": "He will weep if the server goes down again.", "example_zh": "如果服务器再次宕机，他会哭泣。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "welfare", "gloss": "n. 幸福，福利", "example_en": "Our company offers excellent welfare benefits for employees.", "example_zh": "我们公司为员工提供优厚的福利。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "well", "gloss": "adv. 好，令人满意地，完全地 adj. 好的，健康的 int. 表示惊讶同意或犹豫等，亦用于接话语；好吧，那么，哎呀 n. 井", "example_en": "The software performed well during the testing phase.", "example_zh": "软件在测试阶段运行得很好。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "west", "gloss": "adj. （在）西；向西，从西来的 adv. 在西方，向西方 n. 西部；西方", "example_en": "The data center is located in the west region.", "example_zh": "数据中心位于西部地区。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "western", "gloss": "adj. 西方的，西部的", "example_en": "We are adopting western cybersecurity practices for our protocols.", "example_zh": "我们正在为我们的协议采用西方的网络安全实践。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "westwards", "gloss": "adv. 向西", "example_en": "The server traffic is moving westwards due to latency issues.", "example_zh": "由于延迟问题，服务器流量正向西移动。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wet", "gloss": "adj. 湿的，潮的，多雨的", "example_en": "The wet conditions affected our outdoor server installations.", "example_zh": "潮湿的环境影响了我们的户外服务器安装。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whale", "gloss": "n. 鲸", "example_en": "We need to analyze the whale data for our machine learning model.", "example_zh": "我们需要分析鲸鱼数据以优化我们的机器学习模型。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "what", "gloss": "pron. 什么，怎么样 adj. 多么，何等；什么", "example_en": "What tools are necessary for the cloud migration project?", "example_zh": "云迁移项目需要什么工具？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whatever", "gloss": "conj. & pron. 无论什么，不管什么", "example_en": "Whatever technology we choose, it must be scalable.", "example_zh": "无论我们选择什么技术，它都必须可扩展。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wheat", "gloss": "n. 小麦", "example_en": "Our app helps farmers optimize wheat production using data.", "example_zh": "我们的应用帮助农民利用数据优化小麦生产。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "when", "gloss": "conj. 当…的时候 adv. 什么时候，何时", "example_en": "When will the new version of the software be released?", "example_zh": "新版本的软件什么时候发布？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whenever", "gloss": "conj. 每当，无论何时", "example_en": "Whenever we deploy changes, we monitor performance closely.", "example_zh": "每当我们部署更改时，我们会密切监测性能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "where", "gloss": "adv. 在哪里；往哪里", "example_en": "Where should we store the backup data securely?", "example_zh": "我们应该把备份数据安全地存储在哪里？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wherever", "gloss": "conj. 无论在哪里", "example_en": "We can access the system wherever we have internet connectivity.", "example_zh": "只要有网络连接，我们就可以随时访问系统。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whether", "gloss": "conj. 是否", "example_en": "We need to decide whether to implement new security measures.", "example_zh": "我们需要决定是否实施新的安全措施。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "which", "gloss": "pron. 那（哪）一个；那（哪）一些 adj. 这（哪）个；这（哪）些；无论哪个（些）", "example_en": "Which programming language is best for AI development?", "example_zh": "哪种编程语言最适合人工智能开发？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whichever", "gloss": "pron. 无论哪个；无论哪些", "example_en": "We can use whichever framework suits our project requirements.", "example_zh": "我们可以使用任何适合我们项目需求的框架。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "while", "gloss": "conj. 在…的时候，和…同时 n. 一会儿，一段时间", "example_en": "While developing the app, we encountered several bugs.", "example_zh": "在开发应用程序时，我们遇到了几个错误。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whisper", "gloss": "v. 低语，私下说", "example_en": "Let's whisper about the project details in the meeting.", "example_zh": "让我们在会议上低声讨论项目细节。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "white", "gloss": "adj. 白色的 n. 白色", "example_en": "The new server racks are painted white for visibility.", "example_zh": "新的服务器机架被涂成白色以便于识别。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "who", "gloss": "pron. 谁", "example_en": "I need to know who is responsible for this deployment.", "example_zh": "我需要知道谁对这个部署负责。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whole", "gloss": "adj. 整个的", "example_en": "The whole team contributed to the successful launch.", "example_zh": "整个团队都为成功发布做出了贡献。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whose", "gloss": "pron. 谁的", "example_en": "Whose code is causing the performance issues?", "example_zh": "谁的代码导致了性能问题？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "why", "gloss": "adv. & int. 为什么，你难道不知道（表示反驳、不耐烦等）", "example_en": "Do you know why the server is down again?", "example_zh": "你知道服务器为什么又宕机了吗？", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wide", "gloss": "adj. 宽阔的", "example_en": "We need a wide network bandwidth for video streaming.", "example_zh": "我们需要宽带网络来进行视频流传输。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "widespread", "gloss": "adj. 分布广的，普遍的", "example_en": "The update had a widespread impact on all users.", "example_zh": "这次更新对所有用户产生了广泛的影响。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "widow", "gloss": "n. 寡妇", "example_en": "The widow of the engineer received a compensation package.", "example_zh": "工程师的遗孀获得了一份赔偿方案。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wife", "gloss": "n. 妻子", "example_en": "His wife helps him manage the IT consulting business.", "example_zh": "他的妻子帮助他管理IT咨询公司。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wild", "gloss": "adj. 未开发的，荒凉的；野生的，野的", "example_en": "The wild fluctuations in data can skew our analysis.", "example_zh": "数据的剧烈波动可能会扭曲我们的分析。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wildlife", "gloss": "n. 野生动物", "example_en": "We are developing an app to track local wildlife activities.", "example_zh": "我们正在开发一款应用程序来跟踪当地野生动物活动。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "will", "gloss": "n. 意志，遗嘱 v. 将，会（表示将来）；愿意，要", "example_en": "The new software will improve our workflow efficiency.", "example_zh": "新软件将提高我们的工作流程效率。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "willing", "gloss": "adj. 乐意的；愿意的", "example_en": "The team is willing to work overtime on this project.", "example_zh": "团队愿意在这个项目上加班。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "win", "gloss": "v. 获胜，赢得 n. 胜利", "example_en": "Our goal is to win the contract for this project.", "example_zh": "我们的目标是赢得这个项目的合同。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wind", "gloss": "n. 风 vt. 缠，连带；蜿蜒，弯曲", "example_en": "The wind can affect the stability of outdoor servers.", "example_zh": "风会影响户外服务器的稳定性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "window", "gloss": "n. 窗户；计算机的窗", "example_en": "You can open a new window to view the logs.", "example_zh": "你可以打开一个新窗口查看日志。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "windy", "gloss": "adj. 有风的，多风的", "example_en": "It was a windy day when we deployed the antennas.", "example_zh": "在我们部署天线时，天气很有风。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wine", "gloss": "n. 酒", "example_en": "Let's celebrate our success with some wine after work.", "example_zh": "让我们在下班后用一些酒来庆祝我们的成功。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whistle", "gloss": "n. 口哨，口哨声", "example_en": "The team heard a whistle during the code review.", "example_zh": "团队在代码审查期间听到了口哨声。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "whom", "gloss": "pron. （who 的宾格）", "example_en": "The manager asked whom we should contact for support.", "example_zh": "经理问我们应该联系谁以获取支持。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wing", "gloss": "n. 机翼，翅膀", "example_en": "The drone's wing design enhances its flight stability.", "example_zh": "无人机的机翼设计增强了其飞行稳定性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "winner", "gloss": "n. 获胜者", "example_en": "The team celebrated their victory as the project winner.", "example_zh": "团队庆祝他们作为项目获胜者的胜利。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "winter", "gloss": "n. 冬天，冬季", "example_en": "In winter, we optimize the server's energy consumption.", "example_zh": "在冬天，我们优化服务器的能耗。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wipe", "gloss": "v. 擦；擦净；擦干", "example_en": "Please wipe the screen before the presentation starts.", "example_zh": "在演示开始前，请擦拭屏幕。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wire", "gloss": "n. 电线", "example_en": "Make sure the wire connections are secure and insulated.", "example_zh": "确保电线连接安全且绝缘。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wisdom", "gloss": "n. 智慧", "example_en": "Her wisdom in project management is highly regarded.", "example_zh": "她在项目管理方面的智慧受到高度赞赏。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wise", "gloss": "adj. 聪明，英明的，有见识的", "example_en": "It is wise to back up data regularly to avoid loss.", "example_zh": "定期备份数据是明智的，以避免丢失。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wish", "gloss": "n. 愿望，祝愿 vt. 希望，想要，祝愿", "example_en": "I wish to implement more AI features in our software.", "example_zh": "我希望在我们的软件中实现更多的人工智能功能。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "with", "gloss": "prep. 关于，带有，以，和，用，有", "example_en": "We are developing applications with enhanced user security.", "example_zh": "我们正在开发具有增强用户安全性的应用程序。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "withdraw", "gloss": "v. 撤回，撤离", "example_en": "You can withdraw your application if you change your mind.", "example_zh": "如果您改变主意，可以撤回申请。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "within", "gloss": "prep. 在……里面", "example_en": "The data must be processed within 24 hours for accuracy.", "example_zh": "数据必须在24小时内处理，以确保准确性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "without", "gloss": "prep. 没有", "example_en": "The project cannot succeed without proper planning.", "example_zh": "没有适当的规划，项目无法成功。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "witness", "gloss": "v. & n. 目击者，见证人", "example_en": "I can witness the improvements in our system's performance.", "example_zh": "我可以见证我们系统性能的改进。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "woman", "gloss": "n. 妇女女人", "example_en": "The woman leading the tech team is an expert coder.", "example_zh": "领导技术团队的女性是一位专家程序员。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wonder", "gloss": "v. 对…疑惑，感到惊奇，想知道 n. 惊讶，惊叹；奇迹", "example_en": "I wonder how AI will change the future of work.", "example_zh": "我想知道人工智能将如何改变未来的工作。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wonderful", "gloss": "adj. 美妙的，精彩的；了不起的；太好了", "example_en": "The new software update brings wonderful user experience improvements.", "example_zh": "新的软件更新带来了美妙的用户体验改进。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wood", "gloss": "n. 木头，木材，（复）树木，森林", "example_en": "The office furniture is made of reclaimed wood for sustainability.", "example_zh": "办公室家具使用回收木材以实现可持续性。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wooden", "gloss": "adj. 木制的", "example_en": "We are using wooden crates to store equipment safely.", "example_zh": "我们使用木箱安全存放设备。", "reviewed": "pass", "model": "gpt-4o-mini"}
+{"word": "wool", "gloss": "n. 羊毛，羊绒", "example_en": "The team wore wool sweaters for warmth during winter meetings.", "example_zh": "团队在冬季会议期间穿着羊毛毛衣以保持温暖。", "reviewed": "pass", "model": "gpt-4o-mini"}
