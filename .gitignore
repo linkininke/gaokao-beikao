@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+.env.*
+npm-debug.log*
+.vite/
+
+user-data/
+anki-gaokao-cs/.venv/
+anki-gaokao-cs/__pycache__/
+anki-gaokao-cs/media/
+anki-gaokao-cs/output/
+console/node_modules/
+console/dist/
